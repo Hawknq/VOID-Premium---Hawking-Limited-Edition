@@ -1,0 +1,127 @@
+<p align="center">
+  <img src="images/banner.png" alt="VOID Premium" width="100%">
+</p>
+
+<p align="center">
+  <b>Kick klip ve VOD indirici</b> · Windows masaüstü uygulaması<br>
+  Kalite seçimi, 4K 60 fps yükseltme, TikTok / Shorts için dikey çıktı, kalıcı indirme kuyruğu.
+</p>
+
+<p align="center">
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.12.0-f33b46?style=for-the-badge">
+  <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
+  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="VOID-Premium-Setup.zip"><b>⬇ Kurulum dosyasını indir (VOID-Premium-Setup.zip)</b></a>
+</p>
+
+---
+
+## Ekran görüntüleri
+
+| Ana sayfa | Kanal tarayıcı |
+| --- | --- |
+| ![Ana sayfa](images/01-ana-sayfa.png) | ![Kanal tarayıcı](images/02-kanal-tarayici.png) |
+
+| Kalite ve dikey format | Ayarlar |
+| --- | --- |
+| ![Kalite ve dikey format](images/03-kalite-ve-dikey.png) | ![Ayarlar](images/04-ayarlar.png) |
+
+> Ekran görüntülerindeki başlıklar ve küçük resimler örnek veridir.
+
+## Özellikler
+
+- **Klip ve VOD indirme:** Kick linkini yapıştır ya da bir kanalı aç, istediğini seç.
+- **Kalite seçimi:** Kaynağın tüm kaliteleri (1080p60, 720p60, 480p…) düşükten yükseğe sıralı ve her biri için **tahmini boyut**.
+- **4K 60 / 2K 60 / 1080p60 yükseltme:** Kick'in sunduğundan yüksek çıktı (gerçek detay eklemez, bunu uygulama da belirtir).
+- **Kısa video (TikTok · YouTube Shorts · Reels):** 1080×1920 veya 720×1280 dikey çıktı, *bulanık arka plan* ya da *kırp* (sol – orta – sağ konumu sen seçersin). Aynı bölümden aralığı **GIF** olarak da kaydedebilirsin.
+- **YouTube indirme:** Video ya da yalnızca ses; 144p'den 4K'ya kalite seçimi ve tahmini boyut. Gerekli araçlar ilk kullanımda otomatik indirilir.
+- **Uygulama içinden güncelleme:** Yeni sürüm arka planda indirilip doğrulanır, "Şimdi kur" ile tek tıkla kurulur.
+- **Uygulama içinde izle:** Klipleri ve VOD'ları indirmeden önce oynatıcıda izle.
+- **Bölüm kırpma:** Videonun yalnızca istediğin aralığını indir; önizlemede o anı başlangıç/bitiş yap, kareyi PNG kaydet.
+- **Kanal tarayıcı:** Tarih, süre, izlenme ve "en çok izlenen N" filtreleri, toplu seçim, "tüm klipleri indir".
+- **Başlangıç ekranı:** Bağlantıyı yapıştır, Kick mi YouTube mı olduğunu anlayıp doğru yere götürsün; kategori kartları, özet sayılar ve son indirmeler tek ekranda.
+- **Kalıcı kuyruk:** Paralel indirme (1–8), öncelik, duraklat/iptal/tekrar dene, hız sınırı; uygulamayı kapatsan da kaldığı yerden sürer.
+- **Pano algılama ve sürükle-bırak:** Kick linki kopyalayınca ya da pencereye bırakınca analiz önerir.
+- **Arka planda çalışma:** Sistem tepsisi, Windows ile başlatma, bitince bildirim.
+- **İndirme geçmişi:** Kick ve YouTube için ayrı filtre ve ayrı temizleme, arama, klasörde göster, tekrar indir.
+- **Dosya adı şablonu, güncelleme bildirimi ve hata raporu:** Ayarlardan dosya adını kendin belirle, yeni sürüm çıkınca haber al, sorun olursa tek tıkla rapor kopyala.
+- **Yazı boyutu ayarı** ve koyu, sade **VOID** tasarımı.
+- ffmpeg uygulamanın içinde gelir, ayrıca kurman gerekmez.
+
+## Kurulum
+
+1. [VOID-Premium-Setup.zip](VOID-Premium-Setup.zip) dosyasını indir ve zip'ten çıkar.
+2. `VOID-Premium-Setup-x.y.z.exe` dosyasını çalıştır, sihirbazı izle (yönetici izni gerekmez).
+3. Windows SmartScreen uyarısı çıkarsa **Ek bilgi → Yine de çalıştır** de. Uygulama henüz kod imzalı değildir, bu yüzden Windows yayımcıyı tanımaz.
+4. Masaüstündeki **VOID Premium** kısayolundan aç.
+
+**Güncelleme:** Yeni sürümün kurulum dosyasını eskisinin üzerine kurman yeterli. Ayarların ve geçmişin korunur.
+
+## Kullanım
+
+1. Kick klip veya VOD linkini yapıştır → **Analiz Et**.
+2. **İndir**'e bas, açılan panelden kaliteyi seç. İstersen *Kısa video* bölümünden dikey format, *Bölüm* alanından kırpma seç.
+3. **Kuyruğa ekle**. İlerleme, hız ve kalan süre sağdaki kuyrukta görünür.
+4. Bir kanalın tüm içeriğine bakmak için **Kanal Tarayıcı** sekmesinde kanal adını yaz (örn. `hawking`).
+
+İpuçları:
+- **İzle** düğmesi klibi indirmeden uygulama içinde oynatır.
+- Pencere açıkken bir Kick linki kopyalarsan uygulama "Panoda Kick linki var" diye sorar.
+- Pencereyi kapatınca uygulama tepside çalışmaya devam eder; tamamen çıkmak için tepsi simgesine sağ tıkla → **Çıkış**.
+
+## Sık sorulanlar
+
+<details>
+<summary><b>Kick erişimi engelledi / bağlantı yok diyor</b></summary>
+
+Üst bardaki bağlantı rozetine tıkla → **Bağlantı tanılama**. Hangi adımın başarısız olduğunu gösterir. Birkaç dakika bekleyip tekrar denemek çoğu zaman yeterlidir.
+</details>
+
+<details>
+<summary><b>4K seçeneği gerçekten 4K mı?</b></summary>
+
+Kick yayınları genelde 1080p'ye kadar çıkar. 4K/2K seçenekleri görüntüyü o çözünürlüğe ve 60 kare/sn'ye **yükseltir**; gerçek detay eklemez. Kaynak zaten gerçek 4K60 ise olduğu gibi kopyalanır.
+</details>
+
+<details>
+<summary><b>Abonelere özel VOD'ları indirebilir miyim?</b></summary>
+
+Hayır. Yalnızca herkese açık içerikler indirilir.
+</details>
+
+<details>
+<summary><b>Antivirüs dosyayı karantinaya aldı</b></summary>
+
+İmzasız `.exe` dosyaları bazen yanlış pozitif verir. İstisna ekleyebilirsin.
+</details>
+
+## Notlar
+
+- Yalnızca kendi içeriğini veya indirme iznin olan içerikleri indir; telif ve Kick kullanım koşullarına uymak sana aittir.
+- VOID Premium, Kick ile bağlantılı veya Kick tarafından onaylanmış bir ürün değildir.
+
+## Üçüncü taraf bileşenler
+
+Kurulum paketi şu açık kaynak bileşenleri içerir (her biri kendi lisansına tabidir, VOID lisansı bunları kapsamaz): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) ikilisi ([ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) üzerinden, GPL-3.0-or-later; kaynak kodu ffmpeg.org'dadır), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0).
+
+## Lisans
+
+VOID Premium **açık kaynak değildir**. Kişisel kullanım için ücretsizdir; yeniden yayınlamak, değiştirmek, satmak veya başka bir isimle dağıtmak yasaktır.
+
+- [LICENSE](LICENSE): Tescilli yazılım lisansı
+- [EULA.txt](EULA.txt): Son kullanıcı lisans sözleşmesi
+- [TRADEMARK.md](TRADEMARK.md): VOID™ adı ve logosunun kullanımı
+- [PRIVACY.md](PRIVACY.md): Gizlilik politikası
+
+> 1.12.0 ve önceki sürümler MIT lisansıyla yayınlanmıştı. Sonraki tüm sürümler yukarıdaki lisansa tabidir.
+
+---
+
+<p align="center">
+  <b>VOID™ Premium</b> · © 2026 Tunahan Asma (Hawking) · Tüm hakları saklıdır<br>
+  <a href="https://hawkingunion.space">hawkingunion.space</a>
+</p>
