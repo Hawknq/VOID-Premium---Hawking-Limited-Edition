@@ -115,6 +115,7 @@ VOID Premium **açık kaynak değildir**. Kişisel kullanım için ücretsizdir;
 - [LICENSE](LICENSE): Tescilli yazılım lisansı
 - [EULA.txt](EULA.txt): Son kullanıcı lisans sözleşmesi
 - [TRADEMARK.md](TRADEMARK.md): VOID™ adı ve logosunun kullanımı
+- [PRIVACY.md](PRIVACY.md): Gizlilik politikası
 
 > 1.12.0 ve önceki sürümler MIT lisansıyla yayınlanmıştı. Sonraki tüm sürümler yukarıdaki lisansa tabidir.
 
