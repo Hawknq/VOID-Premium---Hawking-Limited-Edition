@@ -11,7 +11,7 @@
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
   <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.12.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
-  <img alt="Lisans" src="https://img.shields.io/badge/lisans-MIT-f33b46?style=for-the-badge">
+  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -106,8 +106,21 @@ Hayır. Yalnızca herkese açık içerikler indirilir.
 
 ## Üçüncü taraf bileşenler
 
-Kurulum paketi şu açık kaynak bileşenleri içerir: [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) ikilisi ([ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) üzerinden, GPL-3.0-or-later; kaynak kodu ffmpeg.org'dadır), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0).
+Kurulum paketi şu açık kaynak bileşenleri içerir (her biri kendi lisansına tabidir, VOID lisansı bunları kapsamaz): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) ikilisi ([ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) üzerinden, GPL-3.0-or-later; kaynak kodu ffmpeg.org'dadır), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0).
 
 ## Lisans
 
-[MIT](LICENSE)
+VOID Premium **açık kaynak değildir**. Kişisel kullanım için ücretsizdir; yeniden yayınlamak, değiştirmek, satmak veya başka bir isimle dağıtmak yasaktır.
+
+- [LICENSE](LICENSE): Tescilli yazılım lisansı
+- [EULA.txt](EULA.txt): Son kullanıcı lisans sözleşmesi
+- [TRADEMARK.md](TRADEMARK.md): VOID™ adı ve logosunun kullanımı
+
+> 1.12.0 ve önceki sürümler MIT lisansıyla yayınlanmıştı. Sonraki tüm sürümler yukarıdaki lisansa tabidir.
+
+---
+
+<p align="center">
+  <b>VOID™ Premium</b> · © 2026 Tunahan Asma (Hawking) · Tüm hakları saklıdır<br>
+  <a href="https://hawkingunion.space">hawkingunion.space</a>
+</p>

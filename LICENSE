@@ -1,21 +1,84 @@
-MIT License
+VOID PREMIUM — TESCİLLİ YAZILIM LİSANSI / PROPRIETARY SOFTWARE LICENSE
 
-Copyright (c) 2026 Hawking
+Copyright (c) 2026 Tunahan Asma ("Hawking"). Tüm hakları saklıdır. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+──────────────────────────────────────────────
+TÜRKÇE
+──────────────────────────────────────────────
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. SAHİPLİK
+VOID Premium uygulaması, kurulum dosyaları, arayüz tasarımları, logolar,
+görseller ve bu depodaki belgeler (birlikte "Yazılım") Tunahan Asma'ya
+("Hak Sahibi") aittir ve 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile
+uluslararası telif hakkı anlaşmaları kapsamında korunmaktadır.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. AÇIK KAYNAK DEĞİLDİR
+Bu deponun herkese açık olması, Yazılım üzerinde herhangi bir hak verildiği
+anlamına gelmez. Hak Sahibinin yazılı izni olmadan aşağıdakiler YASAKTIR:
+  a) Yazılımı veya kurulum dosyasını başka bir yerde yeniden yayınlamak,
+     dağıtmak, aynalamak (mirror);
+  b) Yazılımı değiştirmek, kaynak koduna dönüştürmek (decompile), tersine
+     mühendislik yapmak (yürürlükteki kanunun açıkça izin verdiği haller hariç);
+  c) Yazılımı satmak, kiralamak, alt lisanslamak veya ticari amaçla kullanmak;
+  d) Yazılımı kendi adına veya başka bir isimle yayınlamak;
+  e) Telif, lisans veya marka bildirimlerini kaldırmak ya da değiştirmek.
+
+3. İZİN VERİLEN KULLANIM
+Bu depodan veya resmi GitHub Releases sayfasından indirilen Yazılım, EULA.txt
+dosyasındaki şartlara göre kişisel ve ticari olmayan amaçlarla kullanılabilir.
+
+4. ÜÇÜNCÜ TARAF BİLEŞENLER
+Kurulum paketi içindeki açık kaynak bileşenler (Electron, ffmpeg, hls.js vb.)
+Hak Sahibine ait değildir ve her biri kendi lisansına tabidir. Bu lisans o
+bileşenler üzerindeki hakları kısıtlamaz. Ayrıntılar README.md dosyasındadır.
+
+5. MARKA
+"VOID", "VOID Premium", VOID logosu ve "Hawking" adı Hak Sahibinin
+markalarıdır. Bu lisans hiçbir marka kullanım hakkı vermez. Bkz. TRADEMARK.md
+
+6. GARANTİ YOKTUR
+Yazılım "OLDUĞU GİBİ" sunulur. Hak Sahibi, Yazılımın kullanımından doğan hiçbir
+doğrudan veya dolaylı zarardan sorumlu tutulamaz.
+
+7. UYGULANACAK HUKUK
+Bu lisans Türkiye Cumhuriyeti hukukuna tabidir.
+
+İzin talepleri: tuna.asma@outlook.com — https://hawkingunion.space
+
+Not: VOID Premium'un 1.12.0 ve önceki sürümleri bu depoda MIT lisansıyla
+yayınlanmıştı. Bu lisans, bu tarihten sonra yayınlanan tüm sürümler için
+geçerlidir.
+
+──────────────────────────────────────────────
+ENGLISH
+──────────────────────────────────────────────
+
+1. OWNERSHIP — The VOID Premium application, installers, interface designs,
+logos, images and documents in this repository (the "Software") are owned by
+Tunahan Asma (the "Owner") and protected by Turkish Law No. 5846 and
+international copyright treaties.
+
+2. NOT OPEN SOURCE — Public visibility grants no rights. Without the Owner's
+prior written permission you may NOT: redistribute or mirror the Software or its
+installer; modify, decompile or reverse engineer it (except where the law
+expressly permits); sell, rent, sublicense or use it commercially; publish it
+under any other name; or remove copyright, license or trademark notices.
+
+3. PERMITTED USE — The Software downloaded from this repository or its official
+GitHub Releases may be used for personal, non-commercial purposes under EULA.txt.
+
+4. THIRD-PARTY COMPONENTS — Open-source components bundled in the installer
+(Electron, ffmpeg, hls.js, etc.) are not owned by the Owner and remain under
+their own licenses. This license does not restrict your rights in them.
+
+5. TRADEMARKS — "VOID", "VOID Premium", the VOID logo and "Hawking" are
+trademarks of the Owner. See TRADEMARK.md.
+
+6. NO WARRANTY — THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+7. GOVERNING LAW — Laws of the Republic of Türkiye.
+
+Permission requests: tuna.asma@outlook.com — https://hawkingunion.space
+
+Note: versions 1.12.0 and earlier were published here under the MIT License.
+This license applies to all versions released after this change.

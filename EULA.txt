@@ -1,0 +1,80 @@
+VOID SON KULLANICI LİSANS SÖZLEŞMESİ (EULA)
+Son güncelleme: 01.12.2026
+
+Bu yazılımı ("Yazılım") kurarak, çalıştırarak veya kullanarak bu sözleşmeyi
+kabul etmiş olursunuz. Kabul etmiyorsanız Yazılımı kullanmayın ve silin.
+
+1. LİSANS
+Tunahan Asma ("Hak Sahibi"), size Yazılımı kişisel ve ticari olmayan amaçlarla
+kullanmanız için münhasır olmayan, devredilemez, geri alınabilir bir kullanım
+hakkı verir. Yazılım satılmaz, yalnızca kullanım lisansı verilir.
+
+2. YASAKLAR
+Şunları yapamazsınız:
+  - Yazılımı kopyalayıp başkalarına dağıtmak, satmak, kiralamak;
+  - Kaynak koduna dönüştürmek (decompile), tersine mühendislik yapmak, çözümlemek
+    (yürürlükteki kanunun açıkça izin verdiği haller hariç);
+  - Yazılımı değiştirmek veya kendi adınızla yayınlamak;
+  - Lisans kontrollerini, VOID Premium özelliklerini veya güvenlik önlemlerini
+    aşmak;
+  - Telif ve marka bildirimlerini kaldırmak.
+
+3. ÜÇÜNCÜ TARAF HİZMETLER
+Yazılım; Discord, Kick, Twitch, Steam, YouTube gibi üçüncü taraf platformlarla
+çalışabilir. Bu platformların kullanım koşullarına uymak sizin
+sorumluluğunuzdadır. VOID bu şirketlerle bağlantılı değildir ve onlar
+tarafından onaylanmamıştır. Bu isimler ilgili sahiplerinin markalarıdır.
+
+4. GÜNCELLEMELER VE SONLANDIRMA
+Hak Sahibi Yazılımı güncelleyebilir, değiştirebilir veya dağıtımını
+durdurabilir. Bu sözleşmeyi ihlal ederseniz lisansınız kendiliğinden sona erer
+ve Yazılımı silmeniz gerekir.
+
+5. GARANTİ REDDİ VE SORUMLULUK
+Yazılım "OLDUĞU GİBİ" sunulur. Hak Sahibi; veri kaybı, hesap kapatılması, cihaz
+arızası veya başka herhangi bir zarardan, kanunun izin verdiği en geniş ölçüde,
+sorumlu değildir.
+
+6. FİKRİ MÜLKİYET
+Yazılım, arayüzü, logoları ve VOID markası Hak Sahibine aittir ve 5846 sayılı
+Fikir ve Sanat Eserleri Kanunu ile korunur.
+
+7. UYGULANACAK HUKUK
+Bu sözleşme Türkiye Cumhuriyeti hukukuna tabidir.
+
+İletişim: tuna.asma@outlook.com — https://hawkingunion.space
+© 2026 Tunahan Asma (Hawking) — VOID™. Tüm hakları saklıdır.
+
+══════════════════════════════════════════════
+VOID END USER LICENSE AGREEMENT (EULA)
+══════════════════════════════════════════════
+
+By installing, running or using this software (the "Software") you agree to this
+agreement. If you do not agree, do not use the Software and delete it.
+
+1. LICENSE — Tunahan Asma (the "Owner") grants you a non-exclusive,
+non-transferable, revocable license to use the Software for personal,
+non-commercial purposes. The Software is licensed, not sold.
+
+2. RESTRICTIONS — You may not copy, distribute, sell or rent the Software;
+decompile, reverse engineer or disassemble it (except where the law expressly
+permits); modify it or publish it under your name; bypass license checks,
+VOID Premium features or security measures; or remove copyright or trademark
+notices.
+
+3. THIRD-PARTY SERVICES — The Software may interact with Discord, Kick, Twitch,
+Steam, YouTube and other platforms. You are responsible for complying with their
+terms. VOID is not affiliated with or endorsed by these companies; their names
+are trademarks of their respective owners.
+
+4. UPDATES AND TERMINATION — The Owner may update, change or discontinue the
+Software. Your license ends automatically if you breach this agreement.
+
+5. DISCLAIMER — THE SOFTWARE IS PROVIDED "AS IS". TO THE MAXIMUM EXTENT PERMITTED
+BY LAW, THE OWNER IS NOT LIABLE FOR DATA LOSS, ACCOUNT BANS, DEVICE FAILURE OR
+ANY OTHER DAMAGE.
+
+6. GOVERNING LAW — Laws of the Republic of Türkiye.
+
+Contact: tuna.asma@outlook.com — https://hawkingunion.space
+© 2026 Tunahan Asma (Hawking) — VOID™. All rights reserved.
