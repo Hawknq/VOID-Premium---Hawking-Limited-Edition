@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.png" alt="VOID Premium" width="100%">
+  <img src="images/hero.png" alt="VOID Premium'u indir" width="100%">
 </p>
 
 <p align="center">
@@ -24,12 +24,17 @@
 </p>
 
 <p align="center">
-  <a href="VOID-Premium-Setup.zip"><b>⬇ Kurulum dosyasını indir (VOID-Premium-Setup.zip)</b></a>
+  <a href="VOID-Premium-Setup.zip"><img src="images/cta.png" alt="VOID Premium’u indir" width="420"></a>
+</p>
+
+<p align="center">
+  <img src="images/divider.svg" alt="" width="100%">
 </p>
 
 ---
 
-## Ekran görüntüleri
+<img src="images/t-ekran.png" alt="" width="100%">
+
 
 | Ana sayfa | Kanal tarayıcı |
 | --- | --- |
@@ -41,7 +46,14 @@
 
 > Ekran görüntülerindeki başlıklar ve küçük resimler örnek veridir.
 
-## Özellikler
+<img src="images/t-ozellik.png" alt="" width="100%">
+
+<p align="center">
+  <img src="images/cards.png" alt="Özellikler" width="100%">
+</p>
+
+<img src="images/t-detay.png" alt="" width="100%">
+
 
 - **Klip ve VOD indirme:** Kick linkini yapıştır ya da bir kanalı aç, istediğini seç.
 - **Kalite seçimi:** Kaynağın tüm kaliteleri (1080p60, 720p60, 480p…) düşükten yükseğe sıralı ve her biri için **tahmini boyut**.
@@ -61,7 +73,8 @@
 - **Yazı boyutu ayarı** ve koyu, sade **VOID** tasarımı.
 - ffmpeg uygulamanın içinde gelir, ayrıca kurman gerekmez.
 
-## Kurulum
+<img src="images/t-kurulum.png" alt="" width="100%">
+
 
 1. [VOID-Premium-Setup.zip](VOID-Premium-Setup.zip) dosyasını indir ve zip'ten çıkar.
 2. `VOID-Premium-Setup-x.y.z.exe` dosyasını çalıştır, sihirbazı izle (yönetici izni gerekmez).
@@ -70,7 +83,8 @@
 
 **Güncelleme:** Yeni sürümün kurulum dosyasını eskisinin üzerine kurman yeterli. Ayarların ve geçmişin korunur.
 
-## Kullanım
+<img src="images/t-kullanim.png" alt="" width="100%">
+
 
 1. Kick klip veya VOD linkini yapıştır → **Analiz Et**.
 2. **İndir**'e bas, açılan panelden kaliteyi seç. İstersen *Kısa video* bölümünden dikey format, *Bölüm* alanından kırpma seç.
@@ -82,7 +96,8 @@
 - Pencere açıkken bir Kick linki kopyalarsan uygulama "Panoda Kick linki var" diye sorar.
 - Pencereyi kapatınca uygulama tepside çalışmaya devam eder; tamamen çıkmak için tepsi simgesine sağ tıkla → **Çıkış**.
 
-## Sık sorulanlar
+<img src="images/t-sss.png" alt="" width="100%">
+
 
 <details>
 <summary><b>Kick erişimi engelledi / bağlantı yok diyor</b></summary>
