@@ -1,5 +1,5 @@
 {
-  "version": "1.16.0",
-  "notes": "Zamanlanmış indirme, kanal takibi, kuyruk dışa/içe aktarma, geçmişte oynat.",
-  "sha256": "1d4663abaf11735136bff795d524bdc7e581e9b0919f5ca31b84c44bc42cca33"
+  "version": "1.17.0",
+  "notes": "İngilizce dil desteği, gece/gündüz modu, zamanlanmış indirme, kanal takibi, kuyruk dışa/içe aktarma, geçmişte oynat.",
+  "sha256": "ae5bb5a87dcab715c228ee324548720b26ef7c55f1b52ef58a77fe35a71f507b"
 }

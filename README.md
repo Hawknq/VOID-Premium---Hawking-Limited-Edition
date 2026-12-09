@@ -18,7 +18,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.16.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.17.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
 </p>
@@ -72,6 +72,7 @@
 - **Zamanlanmış indirme:** Kuyruğu istediğin saatte başlat (örneğin gece 03:00); o ana kadar indirmeler bekler.
 - **Kanal takibi:** Takip ettiğin Kick kanallarında yeni klip çıkınca bildirim gelir; bildirime tıklayınca kanal açılır.
 - **Kuyruğu dışa / içe aktar:** Bekleyen indirmeleri dosyaya kaydet, başka zaman ya da başka bilgisayarda yükle.
+- **Türkçe / English:** Arayüz, bildirimler ve kurulum sihirbazı iki dilli. Ayarlar > Dil'den "Otomatik" (Windows'un diline uyar), Türkçe ya da English seç.
 - **Gece / gündüz modu:** Üst çubuktaki düğme ya da Ctrl+T ile tema değişir; "Sistem" seçeneği Windows'u izler.
 - **Geçmişte oynat:** İndirdiğin dosyayı geçmişten tek tıkla varsayılan oynatıcında aç.
 - **Uygulama içinden güncelleme:** Yeni sürüm arka planda indirilip doğrulanır, "Şimdi kur" ile tek tıkla kurulur.

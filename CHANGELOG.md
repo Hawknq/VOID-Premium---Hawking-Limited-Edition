@@ -1,5 +1,12 @@
 # Sürüm notları
 
+## v1.17.0
+Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir (ayrı yayınlanmadılar).
+- **İngilizce dil desteği:** Arayüz, hata mesajları, bildirimler, tepsi menüsü ve kurulum sihirbazı Türkçe ve İngilizce. Ayarlar > Dil / Language: "Otomatik" (Windows'un diline uyar; Türkçe değilse İngilizce), Türkçe, English. Değişince uygulama kendini yeniler. Video/kanal adları gibi senin verilerin çevrilmez.
+- Kurulum sihirbazı Windows'un diline göre açılır (Türkçe / English).
+- **Gece / gündüz modu** (1.15): Ay/güneş düğmesi, Ayarlar > Görünüm'de Gece / Gündüz / Sistem, Ctrl+T.
+- **Zamanlanmış indirme, kanal takibi, kuyruğu dışa/içe aktarma, geçmişte oynat** (1.16).
+
 ## v1.16.0
 - **Zamanlanmış indirme:** Kuyruk panelindeki "Zamanla" ile bir saat seç; kuyruk o saatte kendiliğinden başlar (saat geçmişse ertesi gün). Sürerken panelde "Kuyruk … başlayacak" yazar, "Kaldır" ile iptal edilir. Uygulama kapanıp açılsa da zamanlama korunur; bilgisayar uykudan dönerse süre dolmuşsa hemen başlar.
 - **Kanal takibi:** Kanal tarayıcıdaki "Takip et" düğmesiyle ya da Ayarlar > Kanal takibi'nden en fazla 10 kanal takip edebilirsin. Her 20 dakikada bir yeni klip aranır; bulunursa bildirim gelir ve tıklayınca kanal açılır. İlk eklemede mevcut klipler için bildirim gelmez. Bildirimler kapalıysa (Ayarlar) takip bildirim göstermez.
