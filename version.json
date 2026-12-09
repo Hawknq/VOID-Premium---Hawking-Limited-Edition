@@ -1,5 +1,5 @@
 {
-  "version": "1.13.0",
-  "notes": "YouTube altyazı ve oynatma listesi, görev çubuğu ilerlemesi, bildirim sesi, geçmiş temizliği, 9:16 kırpma çerçevesi.",
-  "sha256": "5bc0e42171ed522650179916523b1f26dd963a09a5604ef5d6013eee3958181c"
+  "version": "1.14.0",
+  "notes": "Yeni logo ve cilalanmış arayüz.",
+  "sha256": "4e64672823aa9e624ae4b22aaca8c72fce954fd87dd282178309f53e922c4787"
 }

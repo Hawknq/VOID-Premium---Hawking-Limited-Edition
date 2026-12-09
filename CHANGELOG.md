@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## v1.14.0
+- **Yeni logo:** 2x2 VOID işareti yenilendi: parlayan kırmızı V, metalik beyaz harfler, cam gibi çerçeve ve alt kenarda kırmızı ışık. Uygulama simgesi, görev çubuğu, masaüstü kısayolu, kurulum ekranı görselleri ve README görselleri güncellendi.
+- **Arayüz cilası:** Kartlar ve istatistik kutuları hafif derinlik kazandı, üzerine gelince yükselip kırmızı parıldıyor. İlerleme çubukları ışıltılı, ana düğme daha belirgin, odaklanma halkaları yumuşak, kaydırma çubukları ince ve koyu. Sayfa geçişlerinde kısa bir yumuşak giriş var (animasyonları azalt ayarı açıksa kapanır).
+- İşlevlerde değişiklik yok; yalnızca görünüm.
+
 ## v1.13.0
 - **YouTube oynatma listesi:** `youtube.com/playlist?list=…` bağlantısını yapıştır; videolar listelenir, istediklerini seçersin. Seçilenler sırayla indirilir (MP4 ya da yalnızca ses, üst kalite sınırı seçilebilir). Biri indirilemezse diğerleri sürer; "İptal" ile durdurabilirsin. Özel ve silinmiş videolar otomatik atlanır.
 - **YouTube altyazı:** Videoda altyazı varsa "Altyazı da indir (.srt)" seçeneği çıkar. Dil listesinde elle yazılmış altyazılar öne gelir, otomatik olanlar yalnızca videonun kendi dili, Türkçe ve İngilizce için sunulur. İstersen altyazıyı MP4'ün içine ayrı iz olarak gömer (görüntü ve ses yeniden kodlanmaz). Altyazı alınamazsa video yine kaydedilir, sebebi yazılır.
