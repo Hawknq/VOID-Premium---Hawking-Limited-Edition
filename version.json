@@ -1,23 +1,23 @@
 {
-  "version": "1.18.0",
-  "notes": "Yeni: güncelleme penceresinde \"Neler değişti\", açılış ekranı, kurulumda dil seçimi, yeni logo her yerde.",
+  "version": "1.19.0",
+  "notes": "Yeni: toplu bağlantı yapıştırma, kuyruk bitince eylem, kanal klasörleri, ilk açılış turu, kısayol listesi, GitHub'a hata bildir.",
   "changes": {
     "tr": [
-      "Güncelleme bulunca \"Neler değişti\" penceresi açılır; değişiklikler okunup tek tıkla güncellenir.",
-      "Açılış ekranı: logo, yükleme çubuğu ve sürüm numarasıyla.",
-      "Kurulumda English / Türkçe dil seçimi; uygulama seçilen dille açılır.",
-      "Yeni logo her yerde: masaüstü ve Başlat menüsü kısayolları, uygulama ve görev çubuğu simgesi.",
-      "Windows \"Yüklü uygulamalar\" listesine daha eksiksiz kayıt.",
-      "Sol menü alt köşesi hareketli; \"Kick İndir\" sekmesi \"Kick\" oldu."
+      "Toplu yapıştırma: birden çok bağlantı aynı anda analiz edilip kuyruğa eklenir.",
+      "Kuyruk bitince eylem: bildirim, uyku ya da bilgisayarı kapat (30 sn geri sayımla, vazgeçilebilir).",
+      "Kanal klasörleri: indirmeler kanal adına göre alt klasörlere ayrılabilir.",
+      "İlk açılış turu ve ? tuşuyla kısayol listesi.",
+      "GitHub'a bildir: hata raporu hazır Issue şablonuyla açılır.",
+      "İngilizce arayüzde kalan Türkçe metinler düzeltildi."
     ],
     "en": [
-      "A \"What's new\" window opens when an update is found; read the changes and update in one click.",
-      "Splash screen with the logo, a loading bar and the version number.",
-      "English / Türkçe language choice in the installer; the app starts in the chosen language.",
-      "The new logo everywhere: desktop and Start menu shortcuts, app and taskbar icon.",
-      "A fuller entry in the Windows \"Installed apps\" list.",
-      "The bottom-left corner of the sidebar is animated; the \"Kick İndir\" tab is now \"Kick\"."
+      "Bulk paste: several links are analyzed at once and added to the queue.",
+      "After the queue: notify, sleep or shut down (30 s countdown, cancelable).",
+      "Channel folders: downloads can be sorted into per-channel subfolders.",
+      "First-run tour and a shortcut list on the ? key.",
+      "Report on GitHub: opens a bug report with a ready Issue template.",
+      "Remaining Turkish strings in the English UI were fixed."
     ]
   },
-  "sha256": "590ce68329c87595362c2711cce0df34de1093d5f01ee115ac2f817b517925e0"
+  "sha256": "ce7721c7f0e0878466e4672b3e43a676377275854ed1f5a344a1af2de1327e9f"
 }

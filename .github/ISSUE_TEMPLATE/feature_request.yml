@@ -1,0 +1,16 @@
+name: Özellik öner / Suggest a feature
+description: Uygulamaya eklenmesini istediğin bir şey. / Something you would like added.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Ne istiyorsun? / What would you like?
+      description: Ne işine yarar? Nasıl çalışmasını beklersin? / What is it for and how should it work?
+    validations:
+      required: true
+  - type: textarea
+    id: alt
+    attributes:
+      label: Şu an nasıl yapıyorsun? / How do you do it today?
+      description: Varsa bugünkü yöntem ya da benzer bir uygulama. / Your current workaround or a similar app, if any.

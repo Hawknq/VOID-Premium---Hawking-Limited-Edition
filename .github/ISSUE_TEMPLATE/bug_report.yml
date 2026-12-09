@@ -1,0 +1,41 @@
+name: Hata bildir / Report a bug
+description: Uygulamada bir şey çalışmıyor ya da yanlış çalışıyor. / Something is broken or behaves wrongly.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Uygulamada **Ayarlar > Veriler > GitHub'a bildir** düğmesi hata raporunu bu forma kendisi doldurur.
+        The **Settings > Data > Report on GitHub** button fills in the error report for you.
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu? / What happened?
+      description: Ne yapmaya çalışıyordun, ne gördün? / What were you trying to do and what did you see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Nasıl tekrar edilir? / Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: Sürüm / Version
+      placeholder: "1.19.0"
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Hata raporu / Error report
+      description: Uygulamadaki "Raporu kopyala" çıktısını yapıştır (klasör yolu ve bağlantı içermez). / Paste the output of "Copy report" from the app (no folder paths or links).
+      render: text
+  - type: textarea
+    id: shot
+    attributes:
+      label: Ekran görüntüsü / Screenshot
+      description: Varsa buraya sürükleyip bırak. / Drag and drop here if you have one.

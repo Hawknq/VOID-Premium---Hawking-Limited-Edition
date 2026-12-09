@@ -19,7 +19,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.18.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.19.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
 </p>
@@ -82,6 +82,9 @@
 - **Zamanlanmış indirme:** Kuyruğu istediğin saatte başlat (örneğin gece 03:00).
 - **Kanal takibi:** Takip ettiğin Kick kanallarında yeni klip çıkınca bildirim gelir; bildirime tıklayınca kanal açılır.
 - **Kuyruğu dışa / içe aktar:** Bekleyen indirmeleri dosyaya kaydet, başka zaman ya da başka bilgisayarda yükle.
+- **Toplu yapıştırma:** Birden çok bağlantıyı aynı anda yapıştır; hepsi sırayla analiz edilip kuyruğa eklenir.
+- **Kuyruk bitince eylem:** Hiçbir şey yapma, bildirim, uyku ya da bilgisayarı kapat. Uyku/kapatma öncesi 30 saniyelik geri sayım penceresi çıkar, "Vazgeç" ile iptal edilir.
+- **Kanal klasörleri:** İstersen indirmeler kanal adına göre alt klasörlere ayrılır.
 - **Pano algılama ve sürükle-bırak:** Kick linki kopyalayınca ya da pencereye bırakınca analiz önerir.
 - **Arka planda çalışma:** Sistem tepsisi, Windows ile başlatma, bitince bildirim (sesi kapatılabilir), görev çubuğu simgesinde ilerleme.
 
@@ -92,12 +95,13 @@
 ### 🎨 Arayüz
 - **Türkçe / English:** Arayüz, bildirimler ve kurulum sihirbazı iki dilli. Kurulumda ve Ayarlar > Dil'de seçilir ("Otomatik" Windows'un diline uyar).
 - **Gece / gündüz modu:** Üst çubuktaki düğme ya da Ctrl+T; "Sistem" seçeneği Windows'u izler.
+- **İlk açılış turu** ve **kısayol listesi** (`?` tuşu); turu Ayarlar'dan yeniden açabilirsin.
 - **Açılış ekranı** ve hareketli, koyu, sade **VOID** tasarımı; yazı boyutu ayarı.
 - **Başlangıç ekranı:** Bağlantıyı yapıştır, Kick mi YouTube mı olduğunu anlayıp doğru yere götürsün; kategori kartları, özet sayılar ve son indirmeler tek ekranda.
 
 ### 🔄 Kurulum ve güncelleme
 - **Uygulama içinden güncelleme:** Yeni sürüm arka planda indirilip doğrulanır; **"Neler değişti"** penceresi değişiklikleri listeler, "Şimdi kur" ile tek tıkla kurulur.
-- **Dosya adı şablonu ve hata raporu:** Dosya adını Ayarlardan belirle; sorun olursa tek tıkla rapor kopyala.
+- **Dosya adı şablonu ve hata raporu:** Dosya adını Ayarlardan belirle; sorun olursa tek tıkla rapor kopyala ya da **GitHub'a bildir** (hazır şablonla Issue açılır).
 - ffmpeg uygulamanın içinde gelir, ayrıca kurman gerekmez.
 
 <img src="images/t-kurulum.png" alt="" width="100%">

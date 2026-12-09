@@ -1,5 +1,41 @@
 # Sürüm notları
 
+## v1.19.0 — Yeni özellikler
+Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
+
+### Yeni
+- **Toplu yapıştırma:** Birden çok bağlantıyı aynı anda yapıştır; sırayla analiz edilip kuyruğa eklenir.
+- **Kuyruk bitince eylem:** Hiçbir şey yapma / bildirim / uyku / bilgisayarı kapat. Uyku ve kapatma öncesi 30 saniyelik geri sayım penceresi çıkar; "Vazgeç" ile iptal edilir.
+- **Kanal klasörleri:** Açılırsa indirmeler kanal adına göre alt klasörlere ayrılır (Ayarlar).
+- **İlk açılış turu:** İlk kullanımda kısa tanıtım; Ayarlar'dan yeniden açılır.
+- **Kısayol listesi:** `?` tuşuyla tüm klavye kısayolları görünür.
+- **GitHub'a bildir:** Hata raporu, hazır Issue şablonuyla (sürüm ve ayrıntılar dolu) GitHub'da açılır.
+- **Depo:** Issue şablonları (hata / öneri) ve İngilizce ekran görüntülü README.en eklendi.
+
+### Düzeltmeler
+- İngilizce arayüzde kalan Türkçe metinler tarandı ve çevrildi.
+
+### Bilmen gerekenler
+- 1.18.0'dan güncelleyenler "Neler değişti" penceresini görür.
+- Uyku/kapatma eylemleri yalnızca Windows'ta çalışır.
+
+---
+
+## v1.19.0 (English) — New features
+Update from inside the app or run the new installer; your settings and history are kept.
+
+- **Bulk paste:** paste several links at once; they are analyzed in turn and added to the queue.
+- **After the queue finishes:** do nothing / notify / sleep / shut down. Sleep and shutdown show a 30-second countdown window; "Cancel" aborts.
+- **Channel folders:** when on, downloads are sorted into per-channel subfolders (Settings).
+- **First-run tour:** a short intro on first use; reopen it from Settings.
+- **Shortcut list:** press `?` to see every keyboard shortcut.
+- **Report on GitHub:** opens a pre-filled Issue (version and details included).
+- **Repo:** Issue templates (bug / idea) and a README.en with English screenshots.
+- Fix: remaining Turkish strings in the English UI were scanned and translated.
+- Sleep/shutdown actions work on Windows only.
+
+---
+
 ## v1.18.0 — Büyük güncelleme
 Bu sürüm 1.14.0'dan bu yana yapılan her şeyi içerir; aradaki sürümler (1.15–1.17) ayrı yayınlanmadı. Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
 
