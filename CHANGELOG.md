@@ -1,5 +1,18 @@
 # Sürüm notları
 
+## v1.13.0
+- **YouTube oynatma listesi:** `youtube.com/playlist?list=…` bağlantısını yapıştır; videolar listelenir, istediklerini seçersin. Seçilenler sırayla indirilir (MP4 ya da yalnızca ses, üst kalite sınırı seçilebilir). Biri indirilemezse diğerleri sürer; "İptal" ile durdurabilirsin. Özel ve silinmiş videolar otomatik atlanır.
+- **YouTube altyazı:** Videoda altyazı varsa "Altyazı da indir (.srt)" seçeneği çıkar. Dil listesinde elle yazılmış altyazılar öne gelir, otomatik olanlar yalnızca videonun kendi dili, Türkçe ve İngilizce için sunulur. İstersen altyazıyı MP4'ün içine ayrı iz olarak gömer (görüntü ve ses yeniden kodlanmaz). Altyazı alınamazsa video yine kaydedilir, sebebi yazılır.
+- **Hız sınırı YouTube'da da çalışır:** Ayarlar'daki MB/sn sınırı YouTube indirmelerine de uygulanır.
+- **Görev çubuğunda ilerleme:** İndirirken Windows görev çubuğu simgesinde yüzde görünür. Tepsi simgesinin üzerine gelince "N indirme sürüyor" yazar; tepsi menüsüne "İndirme klasörünü aç" eklendi.
+- **Bildirim sesi ayarı:** İndirme bildirimi sessiz gelsin istersen Ayarlar'dan kapatabilirsin (varsayılan açık, eskisi gibi).
+- **Geçmiş temizliği:** Ayarlar > Veriler'e "Eski kayıtları sil" (30 / 90 / 180 gün / 1 yıl) ve "Geçmişi kendiliğinden temizle" eklendi. İndirilen dosyalara dokunulmaz; otomatik temizleme varsayılan olarak kapalıdır.
+- **Dikey kırpma önizlemesi:** "Kırp" modunda kaydırıcıyı oynattıkça önizlemede 9:16 şeridin hangi bölgeyi tutacağı çerçeveyle canlı görünür.
+- **Güncelleme çubuğu:** Yeni sürümün notu, indirme yüzdesi ya da "kuruluma hazır" durumunda da görünür kalır.
+- **Pano:** Panoya kopyalanan oynatma listesi bağlantıları da algılanır.
+- **Düzeltmeler:** Geçmişteki Tümü / Kick / YouTube filtresinde seçili düğme belli olmuyordu, düzeltildi. Hakkında ekranı ve kurulum dosyası artık "Tüm hakları saklıdır" diyor (eski MIT ibaresi kaldırıldı).
+- **Lisans:** 1.13.0 ve sonrası, depodaki `LICENSE` ve `EULA.txt` dosyalarına tabidir. 1.12.0 ve öncesi MIT ile yayınlanmıştı.
+
 ## v1.12.0
 - **Başlangıç ekranı:** Uygulama artık burada açılır. Bağlantıyı yapıştırınca Kick mi YouTube mı olduğunu anlayıp doğru bölüme geçer; kategori kartları (Kick, Kanal Tarayıcı, YouTube, Geçmiş, Ayarlar, Hakkında), özet sayılar (toplam/Kick/YouTube indirme, kuyruk, boş disk) ve son 5 indirme görünür. Eski "Ana Sayfa" artık "Kick İndir". Logoya tıklayınca da buraya dönülür.
 - **YouTube geçmişi:** YouTube indirmeleri geçmişe kaydedilir (başlık, kanal, kalite, boyut). Geçmiş sayfasında Tümü / Kick / YouTube filtresi vardır; "Geçmişi temizle" seçili türü siler, indirilen dosyalara dokunmaz. YouTube kaydında "Tekrar indir" videoyu YouTube sekmesinde yeniden açar.

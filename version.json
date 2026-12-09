@@ -1,5 +1,5 @@
 {
-  "version": "1.12.0",
-  "notes": "Başlangıç ekranı, YouTube geçmişi ve kısayollar.",
-  "sha256": "40edf90255d9a4f0293a4d2836270081e3c9fffbbccfaf0dba152b70cb6d8c21"
+  "version": "1.13.0",
+  "notes": "YouTube altyazı ve oynatma listesi, görev çubuğu ilerlemesi, bildirim sesi, geçmiş temizliği, 9:16 kırpma çerçevesi.",
+  "sha256": "5bc0e42171ed522650179916523b1f26dd963a09a5604ef5d6013eee3958181c"
 }
