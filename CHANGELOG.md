@@ -16,6 +16,7 @@ Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir; onlar ayrı yayınlanmadı.
 - **Kurulum dili seçimi:** Kurulum başlarken English / Türkçe seçilir; sihirbaz seçilen dilde açılır.
 - **Hareketli sol alt köşe:** Süzülen kırmızı çizgiler, nefes alan logo parıltısı, PREMIUM yazısında ışık geçişi. "Animasyonları azalt" açıksa hareket durur.
 - Sol menüdeki "Kick İndir" sekmesi "Kick" oldu.
+- **Programlar listesi:** Uygulama Windows'un "Yüklü uygulamalar" / "Program ekle kaldır" listesine daha eksiksiz bilgiyle (boyut, sessiz kaldırma, bağlantı) kaydedilir.
 - **Yeni logo her yerde:** Masaüstü ve Başlat menüsü kısayolları, uygulama simgesi ve görev çubuğu yeni logoyu kullanır. Kurulum, Windows'un simge önbelleğini de yeniler; eski logo görünmeye devam ederse bilgisayarı yeniden başlatman yeterli.
 - Yeni logo ve cilalı arayüz: kartlarda derinlik, ışıltılı ilerleme çubukları, yumuşak sayfa geçişleri (animasyonları azalt ayarı açıksa kapanır).
 - Uygulama simgesi, kurulum ekranı ve README görselleri yeni logoya göre güncellendi.
