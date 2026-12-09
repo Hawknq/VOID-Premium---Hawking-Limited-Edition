@@ -18,7 +18,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.15.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.16.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
 </p>
@@ -69,6 +69,11 @@
 - **Kısa video (TikTok · YouTube Shorts · Reels):** 1080×1920 veya 720×1280 dikey çıktı, *bulanık arka plan* ya da *kırp* (sol – orta – sağ konumu sen seçersin, önizlemede kalacak bölge çerçeveyle görünür). Aynı bölümden aralığı **GIF** olarak da kaydedebilirsin.
 - **YouTube indirme:** Video ya da yalnızca ses; 144p'den 4K'ya kalite seçimi ve tahmini boyut. İstersen **altyazıyı** (.srt) da indirir ya da MP4'ün içine gömer. Gerekli araçlar ilk kullanımda otomatik indirilir.
 - **YouTube oynatma listesi:** Liste bağlantısını yapıştır, istediğin videoları seç; sırayla indirilir, biri hata verirse diğerleri sürer.
+- **Zamanlanmış indirme:** Kuyruğu istediğin saatte başlat (örneğin gece 03:00); o ana kadar indirmeler bekler.
+- **Kanal takibi:** Takip ettiğin Kick kanallarında yeni klip çıkınca bildirim gelir; bildirime tıklayınca kanal açılır.
+- **Kuyruğu dışa / içe aktar:** Bekleyen indirmeleri dosyaya kaydet, başka zaman ya da başka bilgisayarda yükle.
+- **Gece / gündüz modu:** Üst çubuktaki düğme ya da Ctrl+T ile tema değişir; "Sistem" seçeneği Windows'u izler.
+- **Geçmişte oynat:** İndirdiğin dosyayı geçmişten tek tıkla varsayılan oynatıcında aç.
 - **Uygulama içinden güncelleme:** Yeni sürüm arka planda indirilip doğrulanır, "Şimdi kur" ile tek tıkla kurulur.
 - **Uygulama içinde izle:** Klipleri ve VOD'ları indirmeden önce oynatıcıda izle.
 - **Bölüm kırpma:** Videonun yalnızca istediğin aralığını indir; önizlemede o anı başlangıç/bitiş yap, kareyi PNG kaydet.

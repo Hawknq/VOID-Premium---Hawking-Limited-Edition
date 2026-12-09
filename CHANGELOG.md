@@ -1,5 +1,12 @@
 # Sürüm notları
 
+## v1.16.0
+- **Zamanlanmış indirme:** Kuyruk panelindeki "Zamanla" ile bir saat seç; kuyruk o saatte kendiliğinden başlar (saat geçmişse ertesi gün). Sürerken panelde "Kuyruk … başlayacak" yazar, "Kaldır" ile iptal edilir. Uygulama kapanıp açılsa da zamanlama korunur; bilgisayar uykudan dönerse süre dolmuşsa hemen başlar.
+- **Kanal takibi:** Kanal tarayıcıdaki "Takip et" düğmesiyle ya da Ayarlar > Kanal takibi'nden en fazla 10 kanal takip edebilirsin. Her 20 dakikada bir yeni klip aranır; bulunursa bildirim gelir ve tıklayınca kanal açılır. İlk eklemede mevcut klipler için bildirim gelmez. Bildirimler kapalıysa (Ayarlar) takip bildirim göstermez.
+- **Kuyruğu dışa / içe aktar:** Bekleyen, duraklatılmış ve hatalı indirmeler `.json` dosyasına kaydedilir; içe aktarırken yalnızca geçerli kayıtlar alınır, zaten kuyrukta olanlar tekrar eklenmez.
+- **Geçmişte "Oynat":** İndirilen dosya varsayılan oynatıcıyla açılır (yalnızca geçmişte kayıtlı video/ses dosyaları).
+- **Ctrl+T:** Gece / gündüz temasını değiştirir.
+
 ## v1.15.0
 - **Gece / gündüz modu:** Üst çubuktaki ay/güneş düğmesiyle tek tıkta tema değişir. Ayarlar > Görünüm'de "Gece", "Gündüz" ve "Sistem" (Windows'un ayarını izler) seçenekleri var. Seçim hatırlanır; pencere açılırken de seçtiğin temanın rengiyle açılır. Varsayılan gece olarak kalır, yani mevcut görünüm değişmez.
 - README görselleri ve ana ekran logosu yeni logoya göre güncellendi.

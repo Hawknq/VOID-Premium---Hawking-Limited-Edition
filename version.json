@@ -1,5 +1,5 @@
 {
-  "version": "1.15.0",
-  "notes": "Gece / gündüz modu.",
-  "sha256": "7488328d296faf005e122e2e9db5c7dece231168996d9b93a63b7d51f7ca9597"
+  "version": "1.16.0",
+  "notes": "Zamanlanmış indirme, kanal takibi, kuyruk dışa/içe aktarma, geçmişte oynat.",
+  "sha256": "1d4663abaf11735136bff795d524bdc7e581e9b0919f5ca31b84c44bc42cca33"
 }
