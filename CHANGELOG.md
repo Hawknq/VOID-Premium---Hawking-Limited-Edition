@@ -1,13 +1,10 @@
-# Sürüm notları
-
 ## v1.18.0 — Büyük güncelleme
-Bu sürüm 1.14.0'dan bu yana yapılan her şeyi içerir (1.15, 1.16 ve 1.17 ayrı yayınlanmadı; ayrıntıları aşağıda). Tek bir sürüm olarak yayınlandı.
+Bu sürüm 1.14.0'dan bu yana yapılan her şeyi içerir; aradaki sürümler (1.15–1.17) ayrı yayınlanmadı. Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
 
 - **"Neler değişti" penceresi:** Yeni sürüm bulununca değişiklikler ekranda listelenir; "Şimdi güncelle" ya da "Sonra" seçilir. Her sürüm için bir kez kendiliğinden açılır, güncelleme çubuğundaki "Neler değişti" düğmesiyle tekrar açılır. Not: bu pencere 1.18.0'dan itibaren çalışır; 1.17.0 ve öncesinden 1.18.0'a güncellerken eski sürüm bunu göstermez.
 - **Açılış ekranı:** Uygulama açılırken logo, "VOID PREMIUM" yazısı ve akan yükleme çubuğuyla kısa bir açılış ekranı gösterilir; ana pencere hazır olunca kendiliğinden kapanır. Windows ile tepside başlatılırken (gizli başlangıç) gösterilmez. "Animasyonları azalt" açıksa hareket yumuşatılır.
 
-## v1.17.0 — Büyük güncelleme
-Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir; onlar ayrı yayınlanmadı. Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
+
 
 ### Yeni
 - **İngilizce dil desteği:** Arayüz, hata mesajları, bildirimler, tepsi menüsü ve kurulum sihirbazı Türkçe ve İngilizce. Ayarlar > Dil / Language'dan "Otomatik" (Windows'un diline uyar; Türkçe değilse İngilizce), "Türkçe" ya da "English" seç. Değişince uygulama kendini yeniler. Video ve kanal adları gibi senin verilerin çevrilmez. Kurulum sihirbazı da Windows'un diline göre açılır.
@@ -31,18 +28,19 @@ Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir; onlar ayrı yayınlanmadı.
 - Dil varsayılanı "Otomatik"tir. Windows'un dili Türkçe değilse uygulama İngilizce açılır; Ayarlar'dan Türkçe'ye çevirebilirsin.
 - Dosya adı şablonundaki `{kanal} {başlık} {tarih} {tür}` etiketleri dilden bağımsız çalışır.
 
+
+
 ---
 
 ## v1.18.0 (English) — Major update
-This release contains everything since 1.14.0 (1.15, 1.16 and 1.17 were never published separately; details below).
+This release contains everything since 1.14.0; the versions in between (1.15–1.17) were never published separately.
 
 - **"What's new" window:** when an update is found the changes are listed on screen with "Update now" or "Later". It opens once per version and can be reopened from the update bar. Note: this works from 1.18.0 on; apps on 1.17.0 or older do not show it when updating to 1.18.0.
 - **Splash screen:** a short branded splash (logo, "VOID PREMIUM", animated loading bar) is shown while the app starts and closes by itself when the main window is ready. It is not shown for hidden (tray) starts.
 
 ---
 
-## v1.17.0 (English)
-This release also includes everything from 1.15 and 1.16, which were not published separately. You can update from inside the app or run the new installer; your settings and history are kept.
+
 
 ### New
 - **English language support:** The interface, error messages, notifications, tray menu and installer are available in Turkish and English. Choose Settings > Language: "Auto" (follows Windows; English if Windows is not Turkish), "Türkçe" or "English". The app reloads when you change it. Your own data, such as video and channel names, is not translated. The installer also opens in your Windows language.
@@ -59,6 +57,8 @@ This release also includes everything from 1.15 and 1.16, which were not publish
 
 ### Notes
 - The language default is "Auto". If Windows is not set to Turkish the app starts in English; switch back in Settings.
+
+
 
 ---
 
