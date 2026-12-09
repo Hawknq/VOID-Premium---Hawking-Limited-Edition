@@ -1,11 +1,42 @@
 # Sürüm notları
 
-## v1.17.0
-Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir (ayrı yayınlanmadılar).
-- **İngilizce dil desteği:** Arayüz, hata mesajları, bildirimler, tepsi menüsü ve kurulum sihirbazı Türkçe ve İngilizce. Ayarlar > Dil / Language: "Otomatik" (Windows'un diline uyar; Türkçe değilse İngilizce), Türkçe, English. Değişince uygulama kendini yeniler. Video/kanal adları gibi senin verilerin çevrilmez.
-- Kurulum sihirbazı Windows'un diline göre açılır (Türkçe / English).
-- **Gece / gündüz modu** (1.15): Ay/güneş düğmesi, Ayarlar > Görünüm'de Gece / Gündüz / Sistem, Ctrl+T.
-- **Zamanlanmış indirme, kanal takibi, kuyruğu dışa/içe aktarma, geçmişte oynat** (1.16).
+## v1.17.0 — Büyük güncelleme
+Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir; onlar ayrı yayınlanmadı. Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
+
+### Yeni
+- **İngilizce dil desteği:** Arayüz, hata mesajları, bildirimler, tepsi menüsü ve kurulum sihirbazı Türkçe ve İngilizce. Ayarlar > Dil / Language'dan "Otomatik" (Windows'un diline uyar; Türkçe değilse İngilizce), "Türkçe" ya da "English" seç. Değişince uygulama kendini yeniler. Video ve kanal adları gibi senin verilerin çevrilmez. Kurulum sihirbazı da Windows'un diline göre açılır.
+- **Gece / gündüz modu:** Üst çubuktaki ay/güneş düğmesi ya da Ctrl+T ile tema değişir. Ayarlar > Görünüm'de Gece, Gündüz ve Sistem (Windows'u izler) seçenekleri var. Seçim hatırlanır; pencere seçtiğin temanın rengiyle açılır.
+- **Zamanlanmış indirme:** Kuyruk panelindeki "Zamanla" ile bir saat seç; kuyruk o saatte kendiliğinden başlar (saat geçmişse ertesi gün). Uygulama kapanıp açılsa da zamanlama korunur. "Kaldır" ile iptal edilir.
+- **Kanal takibi:** Kanal tarayıcıdaki "Takip et" düğmesiyle ya da Ayarlar > Kanal takibi'nden en fazla 10 Kick kanalı takip et. Her 20 dakikada bir yeni klip aranır; bulunursa bildirim gelir, tıklayınca kanal açılır. İlk eklemede mevcut klipler için bildirim gelmez. Bildirimler kapalıysa takip de bildirim göstermez.
+- **Kuyruğu dışa / içe aktarma:** Bekleyen, duraklatılmış ve hatalı indirmeler `.json` dosyasına kaydedilir; başka zaman ya da başka bilgisayarda içe aktarılır. Yalnızca geçerli kayıtlar alınır, kuyrukta zaten olanlar tekrar eklenmez.
+- **Geçmişte "Oynat":** İndirilen dosya tek tıkla varsayılan oynatıcıda açılır (yalnızca geçmişte kayıtlı video ve ses dosyaları).
+- **Ctrl+T:** Temayı değiştirir.
+
+### İyileştirmeler
+- Yeni logo ve cilalı arayüz: kartlarda derinlik, ışıltılı ilerleme çubukları, yumuşak sayfa geçişleri (animasyonları azalt ayarı açıksa kapanır).
+- Uygulama simgesi, kurulum ekranı ve README görselleri yeni logoya göre güncellendi.
+
+### Bilmen gerekenler
+- Dil varsayılanı "Otomatik"tir. Windows'un dili Türkçe değilse uygulama İngilizce açılır; Ayarlar'dan Türkçe'ye çevirebilirsin.
+- Dosya adı şablonundaki `{kanal} {başlık} {tarih} {tür}` etiketleri dilden bağımsız çalışır.
+
+---
+
+## v1.17.0 (English)
+This release also includes everything from 1.15 and 1.16, which were not published separately. You can update from inside the app or run the new installer; your settings and history are kept.
+
+### New
+- **English language support:** The interface, error messages, notifications, tray menu and installer are available in Turkish and English. Choose Settings > Language: "Auto" (follows Windows; English if Windows is not Turkish), "Türkçe" or "English". The app reloads when you change it. Your own data, such as video and channel names, is not translated. The installer also opens in your Windows language.
+- **Day / night mode:** Switch themes with the moon/sun button in the top bar or Ctrl+T. Settings > Appearance offers Night, Day and System (follows Windows). Your choice is remembered.
+- **Scheduled downloads:** Pick a time with "Schedule" in the queue panel and the queue starts by itself (next day if the time has passed). It survives restarts; "Remove" cancels it.
+- **Channel following:** Follow up to 10 Kick channels from the channel browser or Settings. New clips are checked every 20 minutes and you get a notification; clicking it opens the channel. Existing clips do not trigger notifications when you first add a channel.
+- **Queue export / import:** Save pending, paused and failed downloads to a `.json` file and import them later or on another computer. Only valid entries are accepted and duplicates are skipped.
+- **Play from history:** Open a downloaded file in your default player with one click.
+
+### Notes
+- The language default is "Auto". If Windows is not set to Turkish the app starts in English; switch back in Settings.
+
+---
 
 ## v1.16.0
 - **Zamanlanmış indirme:** Kuyruk panelindeki "Zamanla" ile bir saat seç; kuyruk o saatte kendiliğinden başlar (saat geçmişse ertesi gün). Sürerken panelde "Kuyruk … başlayacak" yazar, "Kaldır" ile iptal edilir. Uygulama kapanıp açılsa da zamanlama korunur; bilgisayar uykudan dönerse süre dolmuşsa hemen başlar.

@@ -1,5 +1,5 @@
 {
   "version": "1.17.0",
-  "notes": "İngilizce dil desteği, gece/gündüz modu, zamanlanmış indirme, kanal takibi, kuyruk dışa/içe aktarma, geçmişte oynat.",
+  "notes": "Yeni: İngilizce dil desteği, gece/gündüz modu (Ctrl+T), zamanlanmış indirme, kanal takibi, kuyruğu dışa/içe aktarma, geçmişte oynat. Ayrıntılar: GitHub sürüm notları.",
   "sha256": "3c8f67aaf1d6e720eaea8e7f35edeb3cd2afb0fe54682c298e6dfdcbe06097ef"
 }
