@@ -1,5 +1,5 @@
 {
-  "version": "1.17.0",
-  "notes": "Yeni: İngilizce dil desteği, gece/gündüz modu (Ctrl+T), zamanlanmış indirme, kanal takibi, kuyruğu dışa/içe aktarma, geçmişte oynat. Ayrıntılar: GitHub sürüm notları.",
-  "sha256": "18e0b2c072a636d8aa971a0dc1798b08fbf199aba4e8e9529f01cdfc6006a413"
+  "version": "1.18.0",
+  "notes": "Yeni: açılış ekranı (splash), kurulumda dil seçimi, program listesi kaydı ve yeni logo her yerde. Ayrıntılar: GitHub sürüm notları.",
+  "sha256": "e9d1a1d9175406ccb9d9d4b82196f77b085dce62309afbc57371c1bed3314a3c"
 }

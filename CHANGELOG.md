@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## v1.18.0
+- **Açılış ekranı:** Uygulama açılırken logo, "VOID PREMIUM" yazısı ve akan yükleme çubuğuyla kısa bir açılış ekranı gösterilir; ana pencere hazır olunca kendiliğinden kapanır. Windows ile tepside başlatılırken (gizli başlangıç) gösterilmez. "Animasyonları azalt" açıksa hareket yumuşatılır.
+
 ## v1.17.0 — Büyük güncelleme
 Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir; onlar ayrı yayınlanmadı. Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
 
@@ -24,6 +27,11 @@ Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir; onlar ayrı yayınlanmadı.
 ### Bilmen gerekenler
 - Dil varsayılanı "Otomatik"tir. Windows'un dili Türkçe değilse uygulama İngilizce açılır; Ayarlar'dan Türkçe'ye çevirebilirsin.
 - Dosya adı şablonundaki `{kanal} {başlık} {tarih} {tür}` etiketleri dilden bağımsız çalışır.
+
+---
+
+## v1.18.0 (English)
+- **Splash screen:** a short branded splash (logo, "VOID PREMIUM", animated loading bar) is shown while the app starts and closes by itself when the main window is ready. It is not shown for hidden (tray) starts.
 
 ---
 
