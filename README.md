@@ -8,7 +8,8 @@
   <a href="https://github.com/Hawknq/VOID-Quality">Quality</a> ·
   <a href="https://github.com/Hawknq/VOID-Deals">Deals</a> ·
   <a href="https://hawkingunion.space">Botlar</a> ·
-  <a href="https://discord.gg/hawkingunion">Discord</a>
+  <a href="https://discord.gg/hawkingunion">Discord</a> ·
+  <a href="README.en.md">🇬🇧 English</a>
 </p>
 
 <p align="center">
@@ -24,7 +25,8 @@
 </p>
 
 <p align="center">
-  <a href="VOID-Premium-Setup.zip"><img src="images/cta.png" alt="VOID Premium’u indir" width="420"></a>
+  <a href="VOID-Premium-Setup.zip"><img src="images/cta.png" alt="VOID Premium’u indir" width="420"></a><br>
+  <sub><a href="CHANGELOG.md">Sürüm notları</a> · <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition/releases/latest">Son sürüm</a></sub>
 </p>
 
 <p align="center">
@@ -62,32 +64,40 @@
 
 <img src="images/t-detay.png" alt="" width="100%">
 
+### ⬇️ İndirme
+- **Klip ve VOD:** Kick linkini yapıştır ya da bir kanalı aç, istediğini seç.
+- **Kalite seçimi:** Kaynağın tüm kaliteleri (1080p60, 720p60, 480p…) düşükten yükseğe sıralı, her biri için **tahmini boyut**.
+- **4K 60 / 2K 60 / 1080p60 yükseltme:** Kick'in sunduğundan yüksek çıktı (gerçek detay eklemez, uygulama da bunu belirtir).
+- **Bölüm kırpma:** Videonun yalnızca istediğin aralığını indir; önizlemede o anı başlangıç/bitiş yap, kareyi PNG kaydet.
+- **Kısa video (TikTok · YouTube Shorts · Reels):** 1080×1920 veya 720×1280 dikey çıktı; *bulanık arka plan* ya da *kırp* (sol – orta – sağ konumu sen seçersin, önizlemede çerçeveyle görünür). Aynı aralığı **GIF** olarak da kaydedebilirsin.
+- **Uygulama içinde izle:** Klipleri ve VOD'ları indirmeden önce oynatıcıda izle.
 
-- **Klip ve VOD indirme:** Kick linkini yapıştır ya da bir kanalı aç, istediğini seç.
-- **Kalite seçimi:** Kaynağın tüm kaliteleri (1080p60, 720p60, 480p…) düşükten yükseğe sıralı ve her biri için **tahmini boyut**.
-- **4K 60 / 2K 60 / 1080p60 yükseltme:** Kick'in sunduğundan yüksek çıktı (gerçek detay eklemez, bunu uygulama da belirtir).
-- **Kısa video (TikTok · YouTube Shorts · Reels):** 1080×1920 veya 720×1280 dikey çıktı, *bulanık arka plan* ya da *kırp* (sol – orta – sağ konumu sen seçersin, önizlemede kalacak bölge çerçeveyle görünür). Aynı bölümden aralığı **GIF** olarak da kaydedebilirsin.
-- **YouTube indirme:** Video ya da yalnızca ses; 144p'den 4K'ya kalite seçimi ve tahmini boyut. İstersen **altyazıyı** (.srt) da indirir ya da MP4'ün içine gömer. Gerekli araçlar ilk kullanımda otomatik indirilir.
-- **YouTube oynatma listesi:** Liste bağlantısını yapıştır, istediğin videoları seç; sırayla indirilir, biri hata verirse diğerleri sürer.
-- **Zamanlanmış indirme:** Kuyruğu istediğin saatte başlat (örneğin gece 03:00); o ana kadar indirmeler bekler.
+### ▶️ YouTube
+- **Video ya da yalnızca ses:** 144p'den 4K'ya kalite seçimi ve tahmini boyut. Gerekli araçlar ilk kullanımda otomatik indirilir.
+- **Altyazı:** İstersen `.srt` olarak indirir ya da MP4'ün içine gömer.
+- **Oynatma listesi:** Liste bağlantısını yapıştır, istediğin videoları seç; sırayla indirilir, biri hata verirse diğerleri sürer.
+
+### 📋 Kuyruk ve otomasyon
+- **Kalıcı kuyruk:** Paralel indirme (1–8), öncelik, duraklat/iptal/tekrar dene, hız sınırı; uygulamayı kapatsan da kaldığı yerden sürer.
+- **Zamanlanmış indirme:** Kuyruğu istediğin saatte başlat (örneğin gece 03:00).
 - **Kanal takibi:** Takip ettiğin Kick kanallarında yeni klip çıkınca bildirim gelir; bildirime tıklayınca kanal açılır.
 - **Kuyruğu dışa / içe aktar:** Bekleyen indirmeleri dosyaya kaydet, başka zaman ya da başka bilgisayarda yükle.
-- **Neler değişti:** Güncelleme bulununca değişiklikler ekranda listelenir.
-- **Açılış ekranı:** Uygulama logo ve yükleme çubuğuyla açılır.
-- **Türkçe / English:** Arayüz, bildirimler ve kurulum sihirbazı iki dilli. Ayarlar > Dil'den "Otomatik" (Windows'un diline uyar), Türkçe ya da English seç.
-- **Gece / gündüz modu:** Üst çubuktaki düğme ya da Ctrl+T ile tema değişir; "Sistem" seçeneği Windows'u izler.
-- **Geçmişte oynat:** İndirdiğin dosyayı geçmişten tek tıkla varsayılan oynatıcında aç.
-- **Uygulama içinden güncelleme:** Yeni sürüm arka planda indirilip doğrulanır, "Şimdi kur" ile tek tıkla kurulur.
-- **Uygulama içinde izle:** Klipleri ve VOD'ları indirmeden önce oynatıcıda izle.
-- **Bölüm kırpma:** Videonun yalnızca istediğin aralığını indir; önizlemede o anı başlangıç/bitiş yap, kareyi PNG kaydet.
-- **Kanal tarayıcı:** Tarih, süre, izlenme ve "en çok izlenen N" filtreleri, toplu seçim, "tüm klipleri indir".
-- **Başlangıç ekranı:** Bağlantıyı yapıştır, Kick mi YouTube mı olduğunu anlayıp doğru yere götürsün; kategori kartları, özet sayılar ve son indirmeler tek ekranda.
-- **Kalıcı kuyruk:** Paralel indirme (1–8), öncelik, duraklat/iptal/tekrar dene, hız sınırı; uygulamayı kapatsan da kaldığı yerden sürer.
 - **Pano algılama ve sürükle-bırak:** Kick linki kopyalayınca ya da pencereye bırakınca analiz önerir.
-- **Arka planda çalışma:** Sistem tepsisi, Windows ile başlatma, bitince bildirim (sesi kapatılabilir). İndirirken görev çubuğu simgesinde ilerleme görünür.
-- **İndirme geçmişi:** Kick ve YouTube için ayrı filtre ve ayrı temizleme, arama, klasörde göster, tekrar indir; eski kayıtları elle ya da kendiliğinden silme.
-- **Dosya adı şablonu, güncelleme bildirimi ve hata raporu:** Ayarlardan dosya adını kendin belirle, yeni sürüm çıkınca haber al, sorun olursa tek tıkla rapor kopyala.
-- **Yazı boyutu ayarı** ve koyu, sade **VOID** tasarımı.
+- **Arka planda çalışma:** Sistem tepsisi, Windows ile başlatma, bitince bildirim (sesi kapatılabilir), görev çubuğu simgesinde ilerleme.
+
+### 🔎 Kanal tarayıcı ve geçmiş
+- **Kanal tarayıcı:** Tarih, süre, izlenme ve "en çok izlenen N" filtreleri, toplu seçim, "tüm klipleri indir".
+- **İndirme geçmişi:** Kick ve YouTube için ayrı filtre ve temizleme, arama, klasörde göster, **tek tıkla oynat**, tekrar indir; eski kayıtları elle ya da kendiliğinden silme.
+
+### 🎨 Arayüz
+- **Türkçe / English:** Arayüz, bildirimler ve kurulum sihirbazı iki dilli. Kurulumda ve Ayarlar > Dil'de seçilir ("Otomatik" Windows'un diline uyar).
+- **Gece / gündüz modu:** Üst çubuktaki düğme ya da Ctrl+T; "Sistem" seçeneği Windows'u izler.
+- **Açılış ekranı** ve hareketli, koyu, sade **VOID** tasarımı; yazı boyutu ayarı.
+- **Başlangıç ekranı:** Bağlantıyı yapıştır, Kick mi YouTube mı olduğunu anlayıp doğru yere götürsün; kategori kartları, özet sayılar ve son indirmeler tek ekranda.
+
+### 🔄 Kurulum ve güncelleme
+- **Uygulama içinden güncelleme:** Yeni sürüm arka planda indirilip doğrulanır; **"Neler değişti"** penceresi değişiklikleri listeler, "Şimdi kur" ile tek tıkla kurulur.
+- **Dosya adı şablonu ve hata raporu:** Dosya adını Ayarlardan belirle; sorun olursa tek tıkla rapor kopyala.
 - ffmpeg uygulamanın içinde gelir, ayrıca kurman gerekmez.
 
 <img src="images/t-kurulum.png" alt="" width="100%">
