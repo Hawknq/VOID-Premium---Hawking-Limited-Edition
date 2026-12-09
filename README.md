@@ -18,7 +18,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.14.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.15.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
 </p>
@@ -47,6 +47,10 @@
 | İndirme geçmişi | Ayarlar |
 | --- | --- |
 | ![İndirme geçmişi](images/07-gecmis.png) | ![Ayarlar](images/04-ayarlar.png) |
+
+| Gündüz modu (açık tema) |
+| --- |
+| ![Gündüz modu](images/08-gunduz-modu.png) |
 
 > Ekran görüntülerindeki başlıklar ve küçük resimler örnek veridir.
 

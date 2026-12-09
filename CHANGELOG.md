@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v1.15.0
+- **Gece / gündüz modu:** Üst çubuktaki ay/güneş düğmesiyle tek tıkta tema değişir. Ayarlar > Görünüm'de "Gece", "Gündüz" ve "Sistem" (Windows'un ayarını izler) seçenekleri var. Seçim hatırlanır; pencere açılırken de seçtiğin temanın rengiyle açılır. Varsayılan gece olarak kalır, yani mevcut görünüm değişmez.
+- README görselleri ve ana ekran logosu yeni logoya göre güncellendi.
+
 ## v1.14.0
 - **Yeni logo:** 2x2 VOID işareti yenilendi: parlayan kırmızı V, metalik beyaz harfler, cam gibi çerçeve ve alt kenarda kırmızı ışık. Uygulama simgesi, görev çubuğu, masaüstü kısayolu, kurulum ekranı görselleri ve README görselleri güncellendi.
 - **Arayüz cilası:** Kartlar ve istatistik kutuları hafif derinlik kazandı, üzerine gelince yükselip kırmızı parıldıyor. İlerleme çubukları ışıltılı, ana düğme daha belirgin, odaklanma halkaları yumuşak, kaydırma çubukları ince ve koyu. Sayfa geçişlerinde kısa bir yumuşak giriş var (animasyonları azalt ayarı açıksa kapanır).
