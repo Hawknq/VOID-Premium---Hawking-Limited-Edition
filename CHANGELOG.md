@@ -13,6 +13,10 @@ Bu sürüm 1.15 ve 1.16'daki yenilikleri de içerir; onlar ayrı yayınlanmadı.
 - **Ctrl+T:** Temayı değiştirir.
 
 ### İyileştirmeler
+- **Kurulum dili seçimi:** Kurulum başlarken English / Türkçe seçilir; sihirbaz seçilen dilde açılır.
+- **Hareketli sol alt köşe:** Süzülen kırmızı çizgiler, nefes alan logo parıltısı, PREMIUM yazısında ışık geçişi. "Animasyonları azalt" açıksa hareket durur.
+- Sol menüdeki "Kick İndir" sekmesi "Kick" oldu.
+- **Yeni logo her yerde:** Masaüstü ve Başlat menüsü kısayolları, uygulama simgesi ve görev çubuğu yeni logoyu kullanır. Kurulum, Windows'un simge önbelleğini de yeniler; eski logo görünmeye devam ederse bilgisayarı yeniden başlatman yeterli.
 - Yeni logo ve cilalı arayüz: kartlarda derinlik, ışıltılı ilerleme çubukları, yumuşak sayfa geçişleri (animasyonları azalt ayarı açıksa kapanır).
 - Uygulama simgesi, kurulum ekranı ve README görselleri yeni logoya göre güncellendi.
 
@@ -32,6 +36,11 @@ This release also includes everything from 1.15 and 1.16, which were not publish
 - **Channel following:** Follow up to 10 Kick channels from the channel browser or Settings. New clips are checked every 20 minutes and you get a notification; clicking it opens the channel. Existing clips do not trigger notifications when you first add a channel.
 - **Queue export / import:** Save pending, paused and failed downloads to a `.json` file and import them later or on another computer. Only valid entries are accepted and duplicates are skipped.
 - **Play from history:** Open a downloaded file in your default player with one click.
+
+### Also
+- The new logo is used everywhere (desktop/Start menu shortcuts, app and taskbar icon); the installer refreshes the Windows icon cache.
+- The installer asks for its language (English / Türkçe) at the start.
+- The bottom-left corner of the sidebar is animated (turned off when Windows "reduce animations" is on). The "Kick İndir" tab is now just "Kick".
 
 ### Notes
 - The language default is "Auto". If Windows is not set to Turkish the app starts in English; switch back in Settings.
