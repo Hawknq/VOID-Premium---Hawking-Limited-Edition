@@ -1,5 +1,23 @@
 {
   "version": "1.18.0",
-  "notes": "Yeni: açılış ekranı (splash), kurulumda dil seçimi, program listesi kaydı ve yeni logo her yerde. Ayrıntılar: GitHub sürüm notları.",
-  "sha256": "e9d1a1d9175406ccb9d9d4b82196f77b085dce62309afbc57371c1bed3314a3c"
+  "notes": "Yeni: güncelleme penceresinde \"Neler değişti\", açılış ekranı, kurulumda dil seçimi, yeni logo her yerde.",
+  "changes": {
+    "tr": [
+      "Güncelleme bulunca \"Neler değişti\" penceresi açılır; değişiklikler okunup tek tıkla güncellenir.",
+      "Açılış ekranı: logo, yükleme çubuğu ve sürüm numarasıyla.",
+      "Kurulumda English / Türkçe dil seçimi; uygulama seçilen dille açılır.",
+      "Yeni logo her yerde: masaüstü ve Başlat menüsü kısayolları, uygulama ve görev çubuğu simgesi.",
+      "Windows \"Yüklü uygulamalar\" listesine daha eksiksiz kayıt.",
+      "Sol menü alt köşesi hareketli; \"Kick İndir\" sekmesi \"Kick\" oldu."
+    ],
+    "en": [
+      "A \"What's new\" window opens when an update is found; read the changes and update in one click.",
+      "Splash screen with the logo, a loading bar and the version number.",
+      "English / Türkçe language choice in the installer; the app starts in the chosen language.",
+      "The new logo everywhere: desktop and Start menu shortcuts, app and taskbar icon.",
+      "A fuller entry in the Windows \"Installed apps\" list.",
+      "The bottom-left corner of the sidebar is animated; the \"Kick İndir\" tab is now \"Kick\"."
+    ]
+  },
+  "sha256": "590ce68329c87595362c2711cce0df34de1093d5f01ee115ac2f817b517925e0"
 }

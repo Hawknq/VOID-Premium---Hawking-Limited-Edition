@@ -72,6 +72,7 @@
 - **Zamanlanmış indirme:** Kuyruğu istediğin saatte başlat (örneğin gece 03:00); o ana kadar indirmeler bekler.
 - **Kanal takibi:** Takip ettiğin Kick kanallarında yeni klip çıkınca bildirim gelir; bildirime tıklayınca kanal açılır.
 - **Kuyruğu dışa / içe aktar:** Bekleyen indirmeleri dosyaya kaydet, başka zaman ya da başka bilgisayarda yükle.
+- **Neler değişti:** Güncelleme bulununca değişiklikler ekranda listelenir.
 - **Açılış ekranı:** Uygulama logo ve yükleme çubuğuyla açılır.
 - **Türkçe / English:** Arayüz, bildirimler ve kurulum sihirbazı iki dilli. Ayarlar > Dil'den "Otomatik" (Windows'un diline uyar), Türkçe ya da English seç.
 - **Gece / gündüz modu:** Üst çubuktaki düğme ya da Ctrl+T ile tema değişir; "Sistem" seçeneği Windows'u izler.
