@@ -19,7 +19,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.19.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.0.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
 </p>
@@ -50,9 +50,13 @@
 | --- | --- |
 | ![İndirme geçmişi](images/07-gecmis.png) | ![Ayarlar](images/04-ayarlar.png) |
 
-| Gündüz modu (açık tema) |
-| --- |
-| ![Gündüz modu](images/08-gunduz-modu.png) |
+| Gündüz modu (açık tema) | Düzenleyici |
+| --- | --- |
+| ![Gündüz modu](images/08-gunduz-modu.png) | ![Düzenleyici](images/09-duzenleyici.png) |
+
+| Kütüphane ve istatistik | Otomasyon |
+| --- | --- |
+| ![Kütüphane](images/10-kutuphane.png) | ![Otomasyon](images/11-otomasyon.png) |
 
 > Ekran görüntülerindeki başlıklar ve küçük resimler örnek veridir.
 
@@ -76,6 +80,35 @@
 - **Video ya da yalnızca ses:** 144p'den 4K'ya kalite seçimi ve tahmini boyut. Gerekli araçlar ilk kullanımda otomatik indirilir.
 - **Altyazı:** İstersen `.srt` olarak indirir ya da MP4'ün içine gömer.
 - **Oynatma listesi:** Liste bağlantısını yapıştır, istediğin videoları seç; sırayla indirilir, biri hata verirse diğerleri sürer.
+
+### ✂️ Düzenleyici (yeni)
+- **Kes, birleştir, hızlandır:** İndirdiğin ya da bilgisayarındaki bir videodan bölümler seç, sırala, birleştir; 0,25×–4× hız ver.
+- **Ses:** Ses seviyesini yükselt/azalt ya da dengele (normalleştir).
+- **Dikey şablon:** TikTok / Shorts / Reels için oyun üstte, kamera altta düzeni; kamera bölgesini önizlemede çerçeveyle seç.
+- **Logo, giriş ve çıkış:** Köşeye logo ekle; başa/sona video ya da görsel ekle.
+- **Kick sohbeti:** Yayının sohbetini videoya göm; sohbet yoğunluğuna göre **en hareketli anları** bul ve bölüm olarak ekle.
+- **Otomatik altyazı:** Çevrimdışı konuşma tanıma ile `.srt` üret, istersen videoya göm.
+
+### 🧰 İndirme motoru (yeni)
+- **Çıktı biçimleri:** MP4, WebM, MP3, M4A.
+- **Hedef boyut:** Discord (10/25/50 MB), WhatsApp (16 MB), X (512 MB) ya da kendi sınırın; dosya o boyutun altına sığdırılır.
+- **Donanım hızlandırma:** NVIDIA, AMD ya da Intel kartını kullan; sorun çıkarsa otomatik işlemciye döner.
+- **Kesilen indirmeye devam:** Doğrudan dosya indirmeleri kaldığı yerden sürer.
+- **Canlı yayın kaydı:** Canlı Kick yayınını kaydet, istediğin an durdur; kayıt korunur.
+
+### 📚 Kütüphane (yeni)
+- **Favoriler, etiketler, koleksiyonlar** ve galeri görünümü.
+- **İstatistik ve disk:** Son 14 gün, en çok indirilen kanallar, disk kullanımı.
+- **Temizlik önerisi** (geri dönüşüm kutusuna gönderir, favorilere dokunmaz) ve **kopya dosya** bulucu.
+- Daha önce indirdiğin içerik tekrar seçilirse uyarır.
+
+### 🤖 Otomasyon (yeni)
+- **Kurallar:** Kanalda yeni klip çıkınca görüntülenme, süre ve kelime koşuluna uyanlar kendiliğinden indirilir.
+- **Zamanlı toplu indirme:** Seçtiğin saat ve günlerde bir kanalın en yeni klipleri indirilir.
+- **Klasör izleme:** Klasöre bırakılan `.txt` / `.url` / `.md` içindeki Kick bağlantıları kuyruğa eklenir.
+
+### 🛠️ Sistem (yeni)
+- **Vekil (proxy)** desteği, **tanılama paketi** (kişisel veri içermeyen ZIP), **mini mod** (Ctrl+M), taşınabilir sürüm betiği ve isteğe bağlı **Discord durumu**.
 
 ### 📋 Kuyruk ve otomasyon
 - **Kalıcı kuyruk:** Paralel indirme (1–8), öncelik, duraklat/iptal/tekrar dene, hız sınırı; uygulamayı kapatsan da kaldığı yerden sürer.

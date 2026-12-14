@@ -16,7 +16,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.19.0-f33b46?style=for-the-badge">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.0.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-included-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-all_rights_reserved-f33b46?style=for-the-badge">
 </p>
@@ -40,6 +40,14 @@
 | --- | --- |
 | ![Download history](images/en-07-history.png) | ![Settings](images/en-04-settings.png) |
 
+| Editor | Library and statistics |
+| --- | --- |
+| ![Editor](images/en-09-editor.png) | ![Library](images/en-10-library.png) |
+
+| Automation |
+| --- |
+| ![Automation](images/en-11-automation.png) |
+
 > The interface is available in Turkish and English (chosen in the installer, or in Settings > Language). Screenshots show the English interface; titles and thumbnails are sample data.
 
 ## Features
@@ -56,6 +64,35 @@
 - **Video or audio only:** 144p to 4K with estimated size. Required tools are downloaded on first use.
 - **Subtitles:** download as `.srt` or embed in the MP4.
 - **Playlists:** paste a playlist link, pick videos; they download in order and a failure does not stop the rest.
+
+### ✂️ Editor (new)
+- **Cut, join, speed up:** pick segments from a video you downloaded or have locally, reorder and join them; speed 0.25×–4×.
+- **Audio:** raise/lower the volume or normalize it.
+- **Vertical template:** game on top, camera below for TikTok / Shorts / Reels; pick the camera area with a frame on the preview.
+- **Logo, intro and outro:** add a corner logo; add a video or image at the start/end.
+- **Kick chat:** burn the stream's chat into the video; find the **most active moments** by chat density and add them as segments.
+- **Automatic subtitles:** generate `.srt` with offline speech recognition and optionally burn them in.
+
+### 🧰 Download engine (new)
+- **Output formats:** MP4, WebM, MP3, M4A.
+- **Target size:** Discord (10/25/50 MB), WhatsApp (16 MB), X (512 MB) or your own limit; the file is fitted under it.
+- **Hardware acceleration:** use an NVIDIA, AMD or Intel card; falls back to the processor automatically on problems.
+- **Resume interrupted downloads:** direct-file downloads continue where they stopped.
+- **Live stream recording:** record a live Kick stream and stop whenever you like; the recording is kept.
+
+### 📚 Library (new)
+- **Favorites, tags, collections** and a gallery view.
+- **Statistics and disk:** last 14 days, most downloaded channels, disk usage.
+- **Cleanup suggestion** (sends to the recycle bin, never touches favorites) and a **duplicate finder**.
+- Warns when you select content you already downloaded.
+
+### 🤖 Automation (new)
+- **Rules:** new clips on a channel that match views, length and word conditions are downloaded automatically.
+- **Scheduled batch download:** a channel's newest clips are downloaded at the times and days you choose.
+- **Folder watch:** Kick links in `.txt` / `.url` / `.md` files dropped into a folder are added to the queue.
+
+### 🛠️ System (new)
+- **Proxy** support, a **diagnostics bundle** (ZIP without personal data), **mini mode** (Ctrl+M), a portable-build script and an optional **Discord status**.
 
 ### 📋 Queue and automation
 - **Persistent queue:** 1–8 parallel downloads, priority, pause/cancel/retry, speed limit; resumes after a restart.

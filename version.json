@@ -1,23 +1,23 @@
 {
-  "version": "1.19.0",
-  "notes": "Yeni: toplu bağlantı yapıştırma, kuyruk bitince eylem, kanal klasörleri, ilk açılış turu, kısayol listesi, GitHub'a hata bildir.",
+  "version": "2.0.0",
+  "notes": "Büyük güncelleme: video düzenleyici, kütüphane, otomasyon, hedef boyut/WebM/MP3, donanım hızlandırma, canlı kayıt, proxy, mini mod.",
   "changes": {
     "tr": [
-      "Toplu yapıştırma: birden çok bağlantı aynı anda analiz edilip kuyruğa eklenir.",
-      "Kuyruk bitince eylem: bildirim, uyku ya da bilgisayarı kapat (30 sn geri sayımla, vazgeçilebilir).",
-      "Kanal klasörleri: indirmeler kanal adına göre alt klasörlere ayrılabilir.",
-      "İlk açılış turu ve ? tuşuyla kısayol listesi.",
-      "GitHub'a bildir: hata raporu hazır Issue şablonuyla açılır.",
-      "İngilizce arayüzde kalan Türkçe metinler düzeltildi."
+      "Düzenleyici: kes, birleştir, hız, ses, dikey şablon, logo, giriş/çıkış, Kick sohbeti, otomatik altyazı.",
+      "İndirme motoru: MP4/WebM/MP3/M4A, hedef boyut, donanım hızlandırma, devam etme, canlı yayın kaydı.",
+      "Kütüphane: favori, etiket, koleksiyon, galeri, istatistik, temizlik ve kopya bulucu.",
+      "Otomasyon: kanal kuralları, zamanlı toplu indirme, klasör izleme.",
+      "Sistem: vekil (proxy), tanılama paketi, mini mod (Ctrl+M), isteğe bağlı Discord durumu.",
+      "Yeni açılış ekranı, güncelleme penceresi ve ilk açılış turu."
     ],
     "en": [
-      "Bulk paste: several links are analyzed at once and added to the queue.",
-      "After the queue: notify, sleep or shut down (30 s countdown, cancelable).",
-      "Channel folders: downloads can be sorted into per-channel subfolders.",
-      "First-run tour and a shortcut list on the ? key.",
-      "Report on GitHub: opens a bug report with a ready Issue template.",
-      "Remaining Turkish strings in the English UI were fixed."
+      "Editor: cut, join, speed, audio, vertical template, logo, intro/outro, Kick chat, automatic subtitles.",
+      "Download engine: MP4/WebM/MP3/M4A, target size, hardware acceleration, resume, live recording.",
+      "Library: favorites, tags, collections, gallery, statistics, cleanup and duplicate finder.",
+      "Automation: channel rules, scheduled batch download, folder watch.",
+      "System: proxy, diagnostics bundle, mini mode (Ctrl+M), optional Discord status.",
+      "New splash screen, update window and first-run tour."
     ]
   },
-  "sha256": "00e3e572089a96061c2dab1dee1bf343a715e53dbf0228a500bb1a2a485fdea5"
+  "sha256": "1b7b9da7d516f5b7d6703b97cb77b540c512df6f2374791ccdc5555901383c11"
 }

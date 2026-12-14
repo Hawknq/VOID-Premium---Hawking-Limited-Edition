@@ -1,5 +1,41 @@
 # Sürüm notları
 
+## v2.0.0 — Büyük güncelleme
+Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
+
+### Yeni
+- **Düzenleyici:** Videodan bölüm kes/birleştir, hız (0,25×–4×), ses seviyesi/normalleştirme, dikey şablon (oyun üstte, kamera altta), logo, giriş/çıkış, Kick sohbetini videoya gömme, en hareketli anları bulma, çevrimdışı otomatik altyazı. Sonuç indirme kuyruğundan geçer.
+- **İndirme motoru:** MP4 / WebM / MP3 / M4A çıktı, hedef dosya boyutu (Discord, WhatsApp, X ya da özel), NVIDIA / AMD / Intel donanım hızlandırma (hata olursa otomatik işlemciye döner), kesilen doğrudan indirmeye devam, canlı yayın kaydı.
+- **Kütüphane:** favoriler, etiketler, koleksiyonlar, galeri görünümü, istatistik ve disk kullanımı, temizlik önerisi, kopya dosya bulucu, "zaten indirilmiş" uyarısı.
+- **Otomasyon:** kanal kuralları (görüntülenme/süre/kelime), zamanlı toplu indirme, klasör izleme.
+- **Sistem:** vekil (proxy) ayarı, tanılama paketi (kişisel veri içermez), mini mod (Ctrl+M), taşınabilir sürüm betiği, isteğe bağlı Discord durumu.
+- **Arayüz:** yeni açılış ekranı ve yumuşak geçiş, zil simgeli güncelleme penceresi ("Daha sonra / Güncelle"), çizgi simgeli ilk açılış turu.
+
+### Düzeltmeler
+- İngilizce arayüz yeni özellikler dahil baştan sona tarandı ve çevrildi.
+
+### Bilmen gerekenler
+- Çevrimdışı altyazı ilk kullanımda yaklaşık 150 MB program ve model indirir; yalnızca Windows'ta çalışır.
+- Kesilen indirmeye devam şimdilik doğrudan dosya indirmelerini kapsar (HLS/VOD'u kapsamaz).
+- Kurulum dosyası henüz kod imzalı değil; Windows SmartScreen uyarısı çıkabilir (imzalama için sertifika gerekir).
+- Discord durumu için kendi Discord uygulama kimliğini girmen gerekir (Ayarlar).
+
+---
+
+## v2.0.0 (English) — Major update
+Update from inside the app or run the new installer; your settings and history are kept.
+
+- **Editor:** cut/join segments, speed (0.25×–4×), volume/normalize, vertical template (game on top, camera below), logo, intro/outro, burn Kick chat into the video, find the most active moments, offline automatic subtitles. Results go through the download queue.
+- **Download engine:** MP4 / WebM / MP3 / M4A output, target file size (Discord, WhatsApp, X or custom), NVIDIA / AMD / Intel hardware acceleration (falls back to the processor on errors), resume interrupted direct downloads, live stream recording.
+- **Library:** favorites, tags, collections, gallery view, statistics and disk usage, cleanup suggestion, duplicate finder, "already downloaded" warning.
+- **Automation:** channel rules (views/length/words), scheduled batch download, folder watch.
+- **System:** proxy setting, diagnostics bundle (no personal data), mini mode (Ctrl+M), portable-build script, optional Discord status.
+- **Interface:** new splash screen with a smooth transition, update window with a bell icon ("Later / Update"), first-run tour with line icons.
+
+Good to know: offline subtitles download about 150 MB of program and model on first use and work on Windows only; resume covers direct-file downloads (not HLS/VOD); the installer is not code-signed yet, so Windows SmartScreen may warn; Discord status needs your own Discord application ID (Settings).
+
+---
+
 ## v1.19.0 — Yeni özellikler
 Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
 
