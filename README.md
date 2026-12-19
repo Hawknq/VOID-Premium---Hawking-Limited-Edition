@@ -7,6 +7,7 @@
   <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition">Premium</a> ·
   <a href="https://github.com/Hawknq/VOID-Quality">Quality</a> ·
   <a href="https://github.com/Hawknq/VOID-Deals">Deals</a> ·
+  <a href="https://github.com/Hawknq/void-capture">Capture</a> ·
   <a href="https://hawkingunion.space">Botlar</a> ·
   <a href="https://discord.gg/hawkingunion">Discord</a>
 </p>
@@ -18,9 +19,9 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.12.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.12.0-22c55e?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
-  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
+  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22c55e?style=for-the-badge">
 </p>
 
 <p align="center">
