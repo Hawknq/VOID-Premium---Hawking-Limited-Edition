@@ -9,7 +9,8 @@
   <a href="https://github.com/Hawknq/VOID-Deals">Deals</a> ·
   <a href="https://github.com/Hawknq/void-capture">Capture</a> ·
   <a href="https://hawkingunion.space">Botlar</a> ·
-  <a href="https://discord.gg/hawkingunion">Discord</a>
+  <a href="https://discord.gg/hawkingunion">Discord</a> ·
+  <a href="README.en.md">🇬🇧 English</a>
 </p>
 
 <p align="center">
@@ -19,7 +20,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.12.0-22c55e?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.0.0-22c55e?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22c55e?style=for-the-badge">
 </p>
@@ -37,13 +38,25 @@
 <img src="images/t-ekran.png" alt="" width="100%">
 
 
-| Ana sayfa | Kanal tarayıcı |
+| Başlangıç | Kanal tarayıcı |
 | --- | --- |
-| ![Ana sayfa](images/01-ana-sayfa.png) | ![Kanal tarayıcı](images/02-kanal-tarayici.png) |
+| ![Başlangıç](images/01-ana-sayfa.png) | ![Kanal tarayıcı](images/02-kanal-tarayici.png) |
 
-| Kalite ve dikey format | Ayarlar |
+| Kalite, dikey format ve kırpma önizlemesi | YouTube oynatma listesi |
 | --- | --- |
-| ![Kalite ve dikey format](images/03-kalite-ve-dikey.png) | ![Ayarlar](images/04-ayarlar.png) |
+| ![Kalite ve dikey format](images/03-kalite-ve-dikey.png) | ![YouTube oynatma listesi](images/06-youtube.png) |
+
+| İndirme geçmişi | Ayarlar |
+| --- | --- |
+| ![İndirme geçmişi](images/07-gecmis.png) | ![Ayarlar](images/04-ayarlar.png) |
+
+| Gündüz modu (açık tema) | Düzenleyici |
+| --- | --- |
+| ![Gündüz modu](images/08-gunduz-modu.png) | ![Düzenleyici](images/09-duzenleyici.png) |
+
+| Kütüphane ve istatistik | Otomasyon |
+| --- | --- |
+| ![Kütüphane](images/10-kutuphane.png) | ![Otomasyon](images/11-otomasyon.png) |
 
 > Ekran görüntülerindeki başlıklar ve küçük resimler örnek veridir.
 
@@ -55,23 +68,73 @@
 
 <img src="images/t-detay.png" alt="" width="100%">
 
-
-- **Klip ve VOD indirme:** Kick linkini yapıştır ya da bir kanalı aç, istediğini seç.
-- **Kalite seçimi:** Kaynağın tüm kaliteleri (1080p60, 720p60, 480p…) düşükten yükseğe sıralı ve her biri için **tahmini boyut**.
-- **4K 60 / 2K 60 / 1080p60 yükseltme:** Kick'in sunduğundan yüksek çıktı (gerçek detay eklemez, bunu uygulama da belirtir).
-- **Kısa video (TikTok · YouTube Shorts · Reels):** 1080×1920 veya 720×1280 dikey çıktı, *bulanık arka plan* ya da *kırp* (sol – orta – sağ konumu sen seçersin). Aynı bölümden aralığı **GIF** olarak da kaydedebilirsin.
-- **YouTube indirme:** Video ya da yalnızca ses; 144p'den 4K'ya kalite seçimi ve tahmini boyut. Gerekli araçlar ilk kullanımda otomatik indirilir.
-- **Uygulama içinden güncelleme:** Yeni sürüm arka planda indirilip doğrulanır, "Şimdi kur" ile tek tıkla kurulur.
-- **Uygulama içinde izle:** Klipleri ve VOD'ları indirmeden önce oynatıcıda izle.
+### ⬇️ İndirme
+- **Klip ve VOD:** Kick linkini yapıştır ya da bir kanalı aç, istediğini seç.
+- **Kalite seçimi:** Kaynağın tüm kaliteleri (1080p60, 720p60, 480p…) düşükten yükseğe sıralı, her biri için **tahmini boyut**.
+- **4K 60 / 2K 60 / 1080p60 yükseltme:** Kick'in sunduğundan yüksek çıktı (gerçek detay eklemez, uygulama da bunu belirtir).
 - **Bölüm kırpma:** Videonun yalnızca istediğin aralığını indir; önizlemede o anı başlangıç/bitiş yap, kareyi PNG kaydet.
-- **Kanal tarayıcı:** Tarih, süre, izlenme ve "en çok izlenen N" filtreleri, toplu seçim, "tüm klipleri indir".
-- **Başlangıç ekranı:** Bağlantıyı yapıştır, Kick mi YouTube mı olduğunu anlayıp doğru yere götürsün; kategori kartları, özet sayılar ve son indirmeler tek ekranda.
+- **Kısa video (TikTok · YouTube Shorts · Reels):** 1080×1920 veya 720×1280 dikey çıktı; *bulanık arka plan* ya da *kırp* (sol – orta – sağ konumu sen seçersin, önizlemede çerçeveyle görünür). Aynı aralığı **GIF** olarak da kaydedebilirsin.
+- **Uygulama içinde izle:** Klipleri ve VOD'ları indirmeden önce oynatıcıda izle.
+
+### ▶️ YouTube
+- **Video ya da yalnızca ses:** 144p'den 4K'ya kalite seçimi ve tahmini boyut. Gerekli araçlar ilk kullanımda otomatik indirilir.
+- **Altyazı:** İstersen `.srt` olarak indirir ya da MP4'ün içine gömer.
+- **Oynatma listesi:** Liste bağlantısını yapıştır, istediğin videoları seç; sırayla indirilir, biri hata verirse diğerleri sürer.
+
+### ✂️ Düzenleyici (yeni)
+- **Kes, birleştir, hızlandır:** İndirdiğin ya da bilgisayarındaki bir videodan bölümler seç, sırala, birleştir; 0,25×–4× hız ver.
+- **Ses:** Ses seviyesini yükselt/azalt ya da dengele (normalleştir).
+- **Dikey şablon:** TikTok / Shorts / Reels için oyun üstte, kamera altta düzeni; kamera bölgesini önizlemede çerçeveyle seç.
+- **Logo, giriş ve çıkış:** Köşeye logo ekle; başa/sona video ya da görsel ekle.
+- **Kick sohbeti:** Yayının sohbetini videoya göm; sohbet yoğunluğuna göre **en hareketli anları** bul ve bölüm olarak ekle.
+- **Otomatik altyazı:** Çevrimdışı konuşma tanıma ile `.srt` üret, istersen videoya göm.
+
+### 🧰 İndirme motoru (yeni)
+- **Çıktı biçimleri:** MP4, WebM, MP3, M4A.
+- **Hedef boyut:** Discord (10/25/50 MB), WhatsApp (16 MB), X (512 MB) ya da kendi sınırın; dosya o boyutun altına sığdırılır.
+- **Donanım hızlandırma:** NVIDIA, AMD ya da Intel kartını kullan; sorun çıkarsa otomatik işlemciye döner.
+- **Kesilen indirmeye devam:** Doğrudan dosya indirmeleri kaldığı yerden sürer.
+- **Canlı yayın kaydı:** Canlı Kick yayınını kaydet, istediğin an durdur; kayıt korunur.
+
+### 📚 Kütüphane (yeni)
+- **Favoriler, etiketler, koleksiyonlar** ve galeri görünümü.
+- **İstatistik ve disk:** Son 14 gün, en çok indirilen kanallar, disk kullanımı.
+- **Temizlik önerisi** (geri dönüşüm kutusuna gönderir, favorilere dokunmaz) ve **kopya dosya** bulucu.
+- Daha önce indirdiğin içerik tekrar seçilirse uyarır.
+
+### 🤖 Otomasyon (yeni)
+- **Kurallar:** Kanalda yeni klip çıkınca görüntülenme, süre ve kelime koşuluna uyanlar kendiliğinden indirilir.
+- **Zamanlı toplu indirme:** Seçtiğin saat ve günlerde bir kanalın en yeni klipleri indirilir.
+- **Klasör izleme:** Klasöre bırakılan `.txt` / `.url` / `.md` içindeki Kick bağlantıları kuyruğa eklenir.
+
+### 🛠️ Sistem (yeni)
+- **Vekil (proxy)** desteği, **tanılama paketi** (kişisel veri içermeyen ZIP), **mini mod** (Ctrl+M), taşınabilir sürüm betiği ve isteğe bağlı **Discord durumu**.
+
+### 📋 Kuyruk ve otomasyon
 - **Kalıcı kuyruk:** Paralel indirme (1–8), öncelik, duraklat/iptal/tekrar dene, hız sınırı; uygulamayı kapatsan da kaldığı yerden sürer.
+- **Zamanlanmış indirme:** Kuyruğu istediğin saatte başlat (örneğin gece 03:00).
+- **Kanal takibi:** Takip ettiğin Kick kanallarında yeni klip çıkınca bildirim gelir; bildirime tıklayınca kanal açılır.
+- **Kuyruğu dışa / içe aktar:** Bekleyen indirmeleri dosyaya kaydet, başka zaman ya da başka bilgisayarda yükle.
+- **Toplu yapıştırma:** Birden çok bağlantıyı aynı anda yapıştır; hepsi sırayla analiz edilip kuyruğa eklenir.
+- **Kuyruk bitince eylem:** Hiçbir şey yapma, bildirim, uyku ya da bilgisayarı kapat. Uyku/kapatma öncesi 30 saniyelik geri sayım penceresi çıkar, "Vazgeç" ile iptal edilir.
+- **Kanal klasörleri:** İstersen indirmeler kanal adına göre alt klasörlere ayrılır.
 - **Pano algılama ve sürükle-bırak:** Kick linki kopyalayınca ya da pencereye bırakınca analiz önerir.
-- **Arka planda çalışma:** Sistem tepsisi, Windows ile başlatma, bitince bildirim.
-- **İndirme geçmişi:** Kick ve YouTube için ayrı filtre ve ayrı temizleme, arama, klasörde göster, tekrar indir.
-- **Dosya adı şablonu, güncelleme bildirimi ve hata raporu:** Ayarlardan dosya adını kendin belirle, yeni sürüm çıkınca haber al, sorun olursa tek tıkla rapor kopyala.
-- **Yazı boyutu ayarı** ve koyu, sade **VOID** tasarımı.
+- **Arka planda çalışma:** Sistem tepsisi, Windows ile başlatma, bitince bildirim (sesi kapatılabilir), görev çubuğu simgesinde ilerleme.
+
+### 🔎 Kanal tarayıcı ve geçmiş
+- **Kanal tarayıcı:** Tarih, süre, izlenme ve "en çok izlenen N" filtreleri, toplu seçim, "tüm klipleri indir".
+- **İndirme geçmişi:** Kick ve YouTube için ayrı filtre ve temizleme, arama, klasörde göster, **tek tıkla oynat**, tekrar indir; eski kayıtları elle ya da kendiliğinden silme.
+
+### 🎨 Arayüz
+- **Türkçe / English:** Arayüz, bildirimler ve kurulum sihirbazı iki dilli. Kurulumda ve Ayarlar > Dil'de seçilir ("Otomatik" Windows'un diline uyar).
+- **Gece / gündüz modu:** Üst çubuktaki düğme ya da Ctrl+T; "Sistem" seçeneği Windows'u izler.
+- **İlk açılış turu** ve **kısayol listesi** (`?` tuşu); turu Ayarlar'dan yeniden açabilirsin.
+- **Açılış ekranı** ve hareketli, koyu, sade **VOID** tasarımı; yazı boyutu ayarı.
+- **Başlangıç ekranı:** Bağlantıyı yapıştır, Kick mi YouTube mı olduğunu anlayıp doğru yere götürsün; kategori kartları, özet sayılar ve son indirmeler tek ekranda.
+
+### 🔄 Kurulum ve güncelleme
+- **Uygulama içinden güncelleme:** Yeni sürüm arka planda indirilip doğrulanır; **"Neler değişti"** penceresi değişiklikleri listeler, "Şimdi kur" ile tek tıkla kurulur.
+- **Dosya adı şablonu ve hata raporu:** Dosya adını Ayarlardan belirle; sorun olursa tek tıkla rapor kopyala ya da **GitHub'a bildir** (hazır şablonla Issue açılır).
 - ffmpeg uygulamanın içinde gelir, ayrıca kurman gerekmez.
 
 <img src="images/t-kurulum.png" alt="" width="100%">
@@ -142,7 +205,7 @@ VOID Premium **açık kaynak değildir**. Kişisel kullanım için ücretsizdir;
 - [TRADEMARK.md](TRADEMARK.md): VOID™ adı ve logosunun kullanımı
 - [PRIVACY.md](PRIVACY.md): Gizlilik politikası
 
-> 1.12.0 ve önceki sürümler MIT lisansıyla yayınlanmıştı. Sonraki tüm sürümler yukarıdaki lisansa tabidir.
+> 1.12.0 ve önceki sürümler MIT lisansıyla yayınlanmıştı. 1.13.0 ve sonraki tüm sürümler yukarıdaki lisansa tabidir.
 
 ---
 

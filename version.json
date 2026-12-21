@@ -1,5 +1,23 @@
 {
-  "version": "1.12.0",
-  "notes": "Başlangıç ekranı, YouTube geçmişi ve kısayollar.",
-  "sha256": "40edf90255d9a4f0293a4d2836270081e3c9fffbbccfaf0dba152b70cb6d8c21"
+  "version": "2.0.0",
+  "notes": "Büyük güncelleme: video düzenleyici, kütüphane, otomasyon, hedef boyut/WebM/MP3, donanım hızlandırma, canlı kayıt, proxy, mini mod.",
+  "changes": {
+    "tr": [
+      "Düzenleyici: kes, birleştir, hız, ses, dikey şablon, logo, giriş/çıkış, Kick sohbeti, otomatik altyazı.",
+      "İndirme motoru: MP4/WebM/MP3/M4A, hedef boyut, donanım hızlandırma, devam etme, canlı yayın kaydı.",
+      "Kütüphane: favori, etiket, koleksiyon, galeri, istatistik, temizlik ve kopya bulucu.",
+      "Otomasyon: kanal kuralları, zamanlı toplu indirme, klasör izleme.",
+      "Sistem: vekil (proxy), tanılama paketi, mini mod (Ctrl+M), isteğe bağlı Discord durumu.",
+      "Yeni açılış ekranı, güncelleme penceresi ve ilk açılış turu."
+    ],
+    "en": [
+      "Editor: cut, join, speed, audio, vertical template, logo, intro/outro, Kick chat, automatic subtitles.",
+      "Download engine: MP4/WebM/MP3/M4A, target size, hardware acceleration, resume, live recording.",
+      "Library: favorites, tags, collections, gallery, statistics, cleanup and duplicate finder.",
+      "Automation: channel rules, scheduled batch download, folder watch.",
+      "System: proxy, diagnostics bundle, mini mode (Ctrl+M), optional Discord status.",
+      "New splash screen, update window and first-run tour."
+    ]
+  },
+  "sha256": "1b7b9da7d516f5b7d6703b97cb77b540c512df6f2374791ccdc5555901383c11"
 }
