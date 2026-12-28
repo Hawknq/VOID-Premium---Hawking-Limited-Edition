@@ -1,19 +1,17 @@
 {
-  "version": "2.3.1",
-  "notes": "Eklenti artık uygulamanın içinden tek tuşla iniyor, Hakkında bölümüne diğer projeler eklendi, arkadan gelen yayın sesi giderildi.",
+  "version": "2.4.0",
+  "notes": "VOID Quality, Deals ve Capture eklentileri artık uygulamanın Eklenti sekmesinden kurulum adımlarıyla indiriliyor.",
   "changes": {
     "tr": [
-      "Eklenti İndirme Merkezi'nden tek tuşla iniyor.",
-      "Yeni Eklenti sekmesi: kurulum adımları ve bağlantı durumu.",
-      "Hakkında bölümünde diğer GitHub projeleri.",
-      "Arkadan gelen yayın sesi ve üst pencere sorunu giderildi."
+      "VOID Quality, Deals ve Capture uygulamadan indirilir.",
+      "Her eklenti için kurulum adımları ve kullanım ipuçları.",
+      "İndirilen eklentiler güncellemeyle yenilenir."
     ],
     "en": [
-      "Get the extension from the Download Center in one click.",
-      "New Extension tab with setup steps and status.",
-      "Other GitHub projects on the About page.",
-      "Fixed background stream audio and the hidden popup."
+      "Get VOID Quality, Deals and Capture from the app.",
+      "Setup steps and usage tips for each.",
+      "Downloaded extensions refresh with updates."
     ]
   },
-  "sha256": "de10e31797ae8dd9eb3d79a4a466cc5487b855131b7670a9fa917d37aa906f60"
+  "sha256": "092f28df90c9a633538287ce36cdf089b5e73ddacdc7e1814f3d2e36cbfe7beb"
 }

@@ -1,5 +1,16 @@
 # Sürüm notları
 
+## v2.4.0 — Tüm VOID eklentileri tek yerde
+- **Eklenti** sekmesinden **VOID Quality 2.0.0**, **VOID Deals 1.8.0** ve **VOID Capture 1.5.0** tek tuşla indirilir.
+- Her eklenti için kısa kullanım ipuçları ve adım adım kurulum (Chrome, Opera, Brave).
+- İndirilen eklentiler uygulama güncellenince yenilenir; daha yeni bir sürümü elle koyduysan geri alınmaz.
+
+## v2.4.0 (English) — All VOID extensions in one place
+- Download VOID Quality, VOID Deals and VOID Capture from the Extension tab, with setup steps.
+- Downloaded copies are refreshed with app updates, never downgraded.
+
+---
+
 ## v2.3.1 — Eklenti uygulamanın içinde, arka plan sesi düzeltmesi
 ### Yeni
 - **🧩 Eklenti sekmesi:** VOID ile indir eklentisi **İndirme Merkezi → Eklentiyi indir** ile tek tuşta Belgeler'e iner; adım adım kurulum, eşleştirme kodu ve bağlantı durumu tek ekranda.

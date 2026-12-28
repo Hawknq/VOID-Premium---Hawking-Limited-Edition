@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.3.1-22c55e?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.4.0-22c55e?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22c55e?style=for-the-badge">
 </p>
@@ -120,6 +120,9 @@ Eklenti uygulamanın içinde gelir; ayrıca bir şey indirmen gerekmez.
 Uygulama güncellendiğinde klasördeki dosyalar da yenilenir; eklenti sayfasında **yenile** demen yeterli.
 
 Bağlantı yalnızca kendi bilgisayarında (127.0.0.1) çalışır, varsayılan olarak kapalıdır ve kod olmadan istek kabul etmez.
+
+### 🧰 Diğer VOID eklentileri
+**Eklenti** sekmesinden **VOID Quality**, **VOID Deals** ve **VOID Capture** de tek tuşla indirilir. Dosyalar **Belgeler\VOID Eklentiler** klasörüne gelir; tarayıcıya "Paketlenmemiş öğe yükle" ile bir kez eklenir.
 
 ### 🧰 İndirme motoru (yeni)
 - **Çıktı biçimleri:** MP4, WebM, MP3, M4A.
