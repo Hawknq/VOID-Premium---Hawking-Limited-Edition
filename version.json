@@ -1,19 +1,19 @@
 {
-  "version": "2.3.0",
-  "notes": "Tarayıcı eklentisi (Chrome, Opera, Brave), torrentte uTP, dosya önceliği ve İzle, RSS beslemeleri, Internet Archive araması, m3u8 indirme.",
+  "version": "2.3.1",
+  "notes": "Arkadan gelen yayın sesi giderildi, Bağlı penceresi artık üstte açılıyor, gizlenen pencerede videolar duruyor.",
   "changes": {
     "tr": [
-      "Tarayıcı eklentisi: indirmeleri devralır, videolara indir düğmesi koyar (Chrome, Opera, Brave).",
-      "Torrent: uTP, dosya önceliği, sıralı indirme ve İzle düğmesi.",
-      "RSS beslemeleri ve Internet Archive araması.",
-      "m3u8 yayın listeleri MP4 olarak iner; .torrent adresleri eklenebilir."
+      "Arkadan gelen Kick yayını sesi giderildi.",
+      "Bağlantı durumu penceresi artık içeriğin altında kalmıyor.",
+      "Pencere gizlenince videolar duruyor.",
+      "Güvenlik güncellemesi (cross-spawn)."
     ],
     "en": [
-      "Browser extension: takes over downloads, adds a download button on videos (Chrome, Opera, Brave).",
-      "Torrent: uTP, file priority, sequential download and a Watch button.",
-      "RSS feeds and Internet Archive search.",
-      "m3u8 playlists are saved as MP4; .torrent addresses can be added."
+      "Fixed background Kick stream audio.",
+      "The connection status popup no longer hides behind the content.",
+      "Videos pause when the window is hidden.",
+      "Security update (cross-spawn)."
     ]
   },
-  "sha256": "21c382126ee6529c6df2d494116df75816faddf0ae1059d4753691d1c5dc11b9"
+  "sha256": "d6454916bf85f9d70158b9e2581fe9bd634be7b652819080972cf4636ee84e20"
 }

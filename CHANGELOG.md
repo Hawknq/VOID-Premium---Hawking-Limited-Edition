@@ -1,5 +1,20 @@
 # Sürüm notları
 
+## v2.3.1 — Arka plandaki ses düzeltmesi
+### Düzeltmeler
+- **Arkadan gelen yayın sesi:** Kick bağlantısı için kullanılan gizli pencere, ana sayfadaki canlı yayını oynatıyordu. Pencere susturuldu ve yayın artık hiç indirilmiyor.
+- **Bağlantı penceresi:** Üst bardaki **Bağlı** düğmesine basınca açılan pencere artık içeriğin üstünde.
+- Pencere küçültülünce ya da tepsiye gizlenince oynatıcılar duruyor.
+- Güvenlik: `cross-spawn` bağımlılığı güncellendi.
+
+## v2.3.1 (English) — Background sound fix
+- Fixed live stream audio coming from the hidden window used to reach Kick; the stream is no longer downloaded at all.
+- The connection status popup now opens above the content.
+- Players pause when the window is minimized or hidden to the tray.
+- Security: updated the `cross-spawn` dependency.
+
+---
+
 ## v2.3.0 — Tarayıcı eklentisi ve güçlü torrent
 Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
 

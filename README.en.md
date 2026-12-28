@@ -16,7 +16,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.3.0-f33b46?style=for-the-badge">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.3.1-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-included-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-all_rights_reserved-f33b46?style=for-the-badge">
 </p>
