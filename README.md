@@ -104,6 +104,9 @@
 - **Internet Archive araması:** Arşivdeki içerikleri arayıp torrentle indirir.
 
 ### 🧩 Tarayıcı eklentisi — VOID ile indir (yeni)
+
+<img src="images/13-eklenti.png" alt="VOID ile indir eklenti penceresi" width="320">
+
 Chrome, Opera ve Brave'de indirmeleri uygulamaya devreder, sayfadaki videolara **indir** düğmesi koyar, sağ tık menüsü ekler.
 
 1. Uygulamada **İndirme Merkezi → Tarayıcı eklentisi** bölümünü aç, bağlantıyı etkinleştir ve **Eklenti klasörünü aç** de.

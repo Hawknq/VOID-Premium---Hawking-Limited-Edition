@@ -88,6 +88,9 @@
 - **Internet Archive search:** Search the archive and download via torrent.
 
 ### 🧩 Browser extension — VOID ile indir (new)
+
+<img src="images/13-eklenti.png" alt="VOID ile indir extension popup" width="320">
+
 For Chrome, Opera and Brave: hands downloads over to the app, adds a **download** button on page videos and a right-click menu. The extension's own interface is in Turkish.
 
 1. In the app open **Download Center → Browser extension**, turn the connection on and choose **Open extension folder**.
