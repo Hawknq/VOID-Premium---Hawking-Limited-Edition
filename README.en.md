@@ -16,7 +16,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.0.0-f33b46?style=for-the-badge">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.1.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-included-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-all_rights_reserved-f33b46?style=for-the-badge">
 </p>
@@ -48,6 +48,10 @@
 | --- |
 | ![Automation](images/en-11-automation.png) |
 
+| Download Center (files + torrents) |
+| --- |
+| ![Download Center](images/en-12-download-center.png) |
+
 > The interface is available in Turkish and English (chosen in the installer, or in Settings > Language). Screenshots show the English interface; titles and thumbnails are sample data.
 
 ## Features
@@ -72,6 +76,11 @@
 - **Logo, intro and outro:** add a corner logo; add a video or image at the start/end.
 - **Kick chat:** burn the stream's chat into the video; find the **most active moments** by chat density and add them as segments.
 - **Automatic subtitles:** generate `.srt` with offline speech recognition and optionally burn them in.
+
+### 📥 Download Center (new)
+- **Accelerated file downloads:** Any `http/https` link downloads with 1–16 parallel connections per file; interrupted downloads resume, with a speed limit and checksum (SHA-256 / SHA-1 / MD5) verification. Files are sorted into folders by type (Video, Music, Documents…).
+- **Torrent and magnet:** Paste a `magnet:` link or choose a `.torrent` file; pick which files to download before it starts. Sharing after the download (by time or ratio) is optional, and download/upload speed limits are available.
+- **Pause / resume / cancel**, live speed, peer and connection counts; in its own tab, separate from the Kick and YouTube queue.
 
 ### 🧰 Download engine (new)
 - **Output formats:** MP4, WebM, MP3, M4A.
@@ -129,11 +138,12 @@
 ## Notes
 
 - Only download your own content or content you have permission to download; complying with copyright and Kick's terms is your responsibility.
+- With torrents your IP address is visible to other peers (the proxy setting does not apply to torrent peers); use a VPN if you want privacy. The torrent engine uses TCP, DHT and trackers only (no uTP or WebRTC peers), so it may find fewer peers than well-known torrent clients.
 - VOID Premium is not affiliated with or endorsed by Kick.
 
 ## Third-party components
 
-The installer bundles these open source components, each under its own license (the VOID license does not cover them): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) binary via [ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) (GPL-3.0-or-later; source at ffmpeg.org), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0).
+The installer bundles these open source components, each under its own license (the VOID license does not cover them): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) binary via [ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) (GPL-3.0-or-later; source at ffmpeg.org), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0), [WebTorrent](https://github.com/webtorrent/webtorrent) and its dependencies (mostly MIT; torrent engine).
 
 ## License
 

@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.0.0-22c55e?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.1.0-22c55e?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22c55e?style=for-the-badge">
 </p>
@@ -58,6 +58,10 @@
 | --- | --- |
 | ![Kütüphane](images/10-kutuphane.png) | ![Otomasyon](images/11-otomasyon.png) |
 
+| İndirme Merkezi (dosya + torrent) |
+| --- |
+| ![İndirme Merkezi](images/12-indirme-merkezi.png) |
+
 > Ekran görüntülerindeki başlıklar ve küçük resimler örnek veridir.
 
 <img src="images/t-ozellik.png" alt="" width="100%">
@@ -88,6 +92,11 @@
 - **Logo, giriş ve çıkış:** Köşeye logo ekle; başa/sona video ya da görsel ekle.
 - **Kick sohbeti:** Yayının sohbetini videoya göm; sohbet yoğunluğuna göre **en hareketli anları** bul ve bölüm olarak ekle.
 - **Otomatik altyazı:** Çevrimdışı konuşma tanıma ile `.srt` üret, istersen videoya göm.
+
+### 📥 İndirme Merkezi (yeni)
+- **Hızlandırılmış dosya indirme:** Herhangi bir `http/https` bağlantısını dosya başına 1–16 paralel bağlantıyla indirir; kesilirse kaldığı yerden sürer, hız sınırı ve sağlama toplamı (SHA-256 / SHA-1 / MD5) doğrulaması vardır. Dosyalar türüne göre klasörlenir (Video, Müzik, Belgeler…).
+- **Torrent ve magnet:** `magnet:` bağlantısı yapıştır ya da `.torrent` dosyası seç; indirmeden önce hangi dosyaların ineceğini seç. İndirme bitince paylaşma (süre ya da oran) isteğe bağlıdır, indirme/yükleme hız sınırı ayarlanır.
+- **Duraklat / devam et / iptal**, canlı hız, eş ve bağlantı sayısı; kendi sekmesinde, Kick ve YouTube kuyruğundan ayrı.
 
 ### 🧰 İndirme motoru (yeni)
 - **Çıktı biçimleri:** MP4, WebM, MP3, M4A.
@@ -190,11 +199,12 @@ Hayır. Yalnızca herkese açık içerikler indirilir.
 ## Notlar
 
 - Yalnızca kendi içeriğini veya indirme iznin olan içerikleri indir; telif ve Kick kullanım koşullarına uymak sana aittir.
+- Torrentte IP adresin diğer eşlere görünür (vekil ayarı torrent eşlerine uygulanmaz); gizlilik istiyorsan VPN kullan. Torrent motoru yalnızca TCP, DHT ve izleyici kullanır; uTP ve WebRTC eşleri yoktur, bu yüzden çok bilinen torrent istemcilerinden daha az eş bulabilir.
 - VOID Premium, Kick ile bağlantılı veya Kick tarafından onaylanmış bir ürün değildir.
 
 ## Üçüncü taraf bileşenler
 
-Kurulum paketi şu açık kaynak bileşenleri içerir (her biri kendi lisansına tabidir, VOID lisansı bunları kapsamaz): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) ikilisi ([ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) üzerinden, GPL-3.0-or-later; kaynak kodu ffmpeg.org'dadır), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0).
+Kurulum paketi şu açık kaynak bileşenleri içerir (her biri kendi lisansına tabidir, VOID lisansı bunları kapsamaz): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) ikilisi ([ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) üzerinden, GPL-3.0-or-later; kaynak kodu ffmpeg.org'dadır), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0), [WebTorrent](https://github.com/webtorrent/webtorrent) ve bağımlılıkları (çoğunlukla MIT; torrent motoru).
 
 ## Lisans
 
