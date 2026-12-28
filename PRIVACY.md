@@ -1,6 +1,6 @@
 # VOID Premium — Gizlilik Politikası
 
-**Son güncelleme: 1 Aralık 2026**
+**Son güncelleme: 28 Aralık 2026**
 
 VOID Premium, Tunahan Asma (Hawking) tarafından geliştirilen bir Windows uygulamasıdır.
 
@@ -19,8 +19,13 @@ Geçmişi uygulama içinden temizleyebilir, uygulamayı kaldırarak verileri sil
 - **Kick** (kick.com ve video sunucuları): Linkini verdiğiniz klip, VOD ve kanal bilgilerini almak ve indirmek için.
 - **YouTube**: Linkini verdiğiniz videoyu indirmek için.
 - **GitHub** (github.com, githubusercontent.com): Yeni sürüm kontrolü, güncelleme dosyası ve YouTube indirme için gereken araçların ilk kullanımda indirilmesi.
+- **İndirme Merkezi:** Senin verdiğin indirme adresleri, eklediğin RSS beslemeleri, arama yaptığında Internet Archive (archive.org).
+- **Torrent:** İzleyiciler, DHT ağı ve diğer eşler; IP adresin onlara görünür.
 
 Bu isteklerde yalnızca istenen içeriğin adresi ve standart bağlantı bilgileri (IP adresi gibi) ilgili siteye iletilir. Bu siteler kendi gizlilik politikalarına tabidir.
+
+## Tarayıcı eklentisi
+"VOID ile indir" eklentisi yalnızca bilgisayarındaki uygulamaya (127.0.0.1) bağlanır. Devrettiğin indirmenin adresini, dosya adını ve geldiği sayfayı uygulamaya iletir; başka bir sunucuya veri göndermez. Çerez ve şifre iletmez. Videoları algılamak için açtığın sayfalardaki medya isteklerine bakar; bu bilgi tarayıcında kalır.
 
 ## Pano
 "Pano algılama" açıkken uygulama, panoya kopyaladığınız metnin Kick veya YouTube linki olup olmadığını **yalnızca bilgisayarınızda** kontrol eder. Pano içeriği kaydedilmez ve gönderilmez.

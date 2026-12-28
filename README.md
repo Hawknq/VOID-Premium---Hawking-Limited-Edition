@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.2.0-22c55e?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.3.0-22c55e?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22c55e?style=for-the-badge">
 </p>
@@ -98,6 +98,19 @@
 - **Torrent ve magnet:** `magnet:` bağlantısı yapıştır ya da `.torrent` dosyası seç; indirmeden önce hangi dosyaların ineceğini seç. İndirme bitince paylaşma (süre ya da oran) isteğe bağlıdır, indirme/yükleme hız sınırı ayarlanır.
 - **Duraklat / devam et / iptal**, canlı hız, eş ve bağlantı sayısı; kendi sekmesinde, Kick ve YouTube kuyruğundan ayrı.
 - **Sürükle-bırak** (bağlantı, magnet, `.torrent`), toplam hız göstergesi ve **Tümünü duraklat / sürdür**.
+- **Torrentte uTP + TCP**, dosya önceliği (★), sıralı indirme ve inen videoyu **İzle** düğmesiyle açma.
+- **Yayın listesi (m3u8):** Videonun `.m3u8` adresini verirsen tek MP4 olarak indirir (DRM korumalı yayınlar indirilmez).
+- **RSS beslemeleri:** Yeni öğeleri listeler; istersen süzgece uyanları kendiliğinden indirir.
+- **Internet Archive araması:** Arşivdeki içerikleri arayıp torrentle indirir.
+
+### 🧩 Tarayıcı eklentisi — VOID ile indir (yeni)
+Chrome, Opera ve Brave'de indirmeleri uygulamaya devreder, sayfadaki videolara **indir** düğmesi koyar, sağ tık menüsü ekler.
+
+1. Uygulamada **İndirme Merkezi → Tarayıcı eklentisi** bölümünü aç, bağlantıyı etkinleştir ve **Eklenti klasörünü aç** de.
+2. Tarayıcıda `chrome://extensions` (Opera: `opera://extensions`, Brave: `brave://extensions`) sayfasında **Geliştirici modu**nu aç, **Paketlenmemiş öğe yükle** ile o klasörü seç.
+3. Uygulamadaki **eşleştirme kodunu** eklentinin penceresine yapıştır.
+
+Bağlantı yalnızca kendi bilgisayarında (127.0.0.1) çalışır, varsayılan olarak kapalıdır ve kod olmadan istek kabul etmez.
 
 ### 🧰 İndirme motoru (yeni)
 - **Çıktı biçimleri:** MP4, WebM, MP3, M4A.
@@ -200,7 +213,7 @@ Hayır. Yalnızca herkese açık içerikler indirilir.
 ## Notlar
 
 - Yalnızca kendi içeriğini veya indirme iznin olan içerikleri indir; telif ve Kick kullanım koşullarına uymak sana aittir.
-- Torrentte IP adresin diğer eşlere görünür (vekil ayarı torrent eşlerine uygulanmaz); gizlilik istiyorsan VPN kullan. Torrent motoru yalnızca TCP, DHT ve izleyici kullanır; uTP ve WebRTC eşleri yoktur, bu yüzden çok bilinen torrent istemcilerinden daha az eş bulabilir.
+- Torrentte IP adresin diğer eşlere görünür (vekil ayarı torrent eşlerine uygulanmaz); gizlilik istiyorsan VPN kullan. Torrent motoru uTP, TCP, DHT ve izleyici kullanır; yalnızca tarayıcıların kullandığı WebRTC eşleri desteklenmez.
 - VOID Premium, Kick ile bağlantılı veya Kick tarafından onaylanmış bir ürün değildir.
 
 ## Üçüncü taraf bileşenler

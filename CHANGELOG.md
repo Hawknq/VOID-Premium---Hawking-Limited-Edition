@@ -1,5 +1,32 @@
 # Sürüm notları
 
+## v2.3.0 — Tarayıcı eklentisi ve güçlü torrent
+Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
+
+### Yeni
+- **🧩 VOID ile indir (Chrome, Opera, Brave):** indirmeleri uygulamaya devreder, videoların üstüne indir düğmesi koyar, sağ tık menüsü ekler. Kurulumu İndirme Merkezi → Tarayıcı eklentisi bölümünde.
+- **🚀 Torrentte uTP desteği:** TCP yanında uTP eşlerine de bağlanır.
+- **★ Dosya önceliği, sıralı indirme ve İzle düğmesi.**
+- **📡 RSS beslemeleri:** süzgece uyan yeni öğeleri kendiliğinden indirebilir.
+- **🔎 Internet Archive araması.**
+- **🎞️ m3u8 yayın listeleri** tek MP4 olarak iner; `.torrent` adresleri doğrudan eklenir.
+
+### Bilmen gerekenler
+- Eklenti mağazada değildir; "Paketlenmemiş öğe yükle" ile elle kurulur.
+- DRM korumalı yayınlar indirilmez; WebRTC eşleri desteklenmez; korsan içerik araması yoktur.
+- Kurulum dosyası imzasız olduğu için antivirüs yanlış pozitif verebilir.
+
+---
+
+## v2.3.0 (English) — Browser extension and stronger torrents
+- **VOID ile indir extension (Chrome, Opera, Brave):** hands downloads to the app, download button on videos, right-click menu.
+- uTP torrent peers, file priority, sequential download, Watch button.
+- RSS feeds with optional auto-download, Internet Archive search.
+- m3u8 playlists saved as one MP4; `.torrent` addresses can be added directly.
+- The extension is loaded unpacked; DRM streams and WebRTC peers are not supported.
+
+---
+
 ## v2.2.0 — İndirme Merkezi
 Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
 

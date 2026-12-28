@@ -1,21 +1,19 @@
 {
-  "version": "2.2.0",
-  "notes": "Yeni İndirme Merkezi: hızlandırılmış dosya indirme, torrent ve magnet, sürükle-bırak, tümünü duraklat/sürdür. Windows paketindeki ffmpeg düzeltildi.",
+  "version": "2.3.0",
+  "notes": "Tarayıcı eklentisi (Chrome, Opera, Brave), torrentte uTP, dosya önceliği ve İzle, RSS beslemeleri, Internet Archive araması, m3u8 indirme.",
   "changes": {
     "tr": [
-      "İndirme Merkezi: dosya, torrent ve magnet indirme için yeni sekme.",
-      "Dosya indirme: 1–16 paralel bağlantı, kaldığı yerden devam, hız sınırı, sağlama toplamı, türe göre klasörleme.",
-      "Torrent: dosya seçimi, isteğe bağlı paylaşım, indirme/yükleme sınırı.",
-      "Sürükle-bırak, tümünü duraklat / sürdür, toplam hız, geçmişte Dosya/Torrent süzgeci.",
-      "Düzeltme: Windows paketine doğru ffmpeg.exe konuldu."
+      "Tarayıcı eklentisi: indirmeleri devralır, videolara indir düğmesi koyar (Chrome, Opera, Brave).",
+      "Torrent: uTP, dosya önceliği, sıralı indirme ve İzle düğmesi.",
+      "RSS beslemeleri ve Internet Archive araması.",
+      "m3u8 yayın listeleri MP4 olarak iner; .torrent adresleri eklenebilir."
     ],
     "en": [
-      "Download Center: new tab for file, torrent and magnet downloads.",
-      "File downloads: 1–16 parallel connections, resume, speed limit, checksum, folders by type.",
-      "Torrent: file selection, optional sharing, download/upload limits.",
-      "Drag and drop, pause all / resume all, total speed, Files/Torrents history filter.",
-      "Fix: the Windows package now ships the correct ffmpeg.exe."
+      "Browser extension: takes over downloads, adds a download button on videos (Chrome, Opera, Brave).",
+      "Torrent: uTP, file priority, sequential download and a Watch button.",
+      "RSS feeds and Internet Archive search.",
+      "m3u8 playlists are saved as MP4; .torrent addresses can be added."
     ]
   },
-  "sha256": "24c5e4174d6e64cceb99dc88cdfe958fac4d86f2d5ffb47988ed8b5f296c2362"
+  "sha256": "3fe5f1057e1127409d178adaf049d9b5da2d0f12f4b8cc6b0fdc1ddf81284464"
 }

@@ -16,7 +16,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.2.0-f33b46?style=for-the-badge">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.3.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-included-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-all_rights_reserved-f33b46?style=for-the-badge">
 </p>
@@ -82,6 +82,19 @@
 - **Torrent and magnet:** Paste a `magnet:` link or choose a `.torrent` file; pick which files to download before it starts. Sharing after the download (by time or ratio) is optional, and download/upload speed limits are available.
 - **Pause / resume / cancel**, live speed, peer and connection counts; in its own tab, separate from the Kick and YouTube queue.
 - **Drag and drop** (links, magnets, `.torrent`), total speed indicator and **Pause all / Resume all**.
+- **uTP + TCP torrents**, file priority (★), sequential download and a **Watch** button for the video being downloaded.
+- **Stream playlists (m3u8):** A `.m3u8` address is saved as a single MP4 (DRM-protected streams are not downloaded).
+- **RSS feeds:** Lists new items and can download the ones matching your filter automatically.
+- **Internet Archive search:** Search the archive and download via torrent.
+
+### 🧩 Browser extension — VOID ile indir (new)
+For Chrome, Opera and Brave: hands downloads over to the app, adds a **download** button on page videos and a right-click menu. The extension's own interface is in Turkish.
+
+1. In the app open **Download Center → Browser extension**, turn the connection on and choose **Open extension folder**.
+2. On `chrome://extensions` (Opera: `opera://extensions`, Brave: `brave://extensions`) enable **Developer mode**, click **Load unpacked** and select that folder.
+3. Paste the app's **pairing code** into the extension popup.
+
+The connection works on your own computer only (127.0.0.1), is off by default and rejects requests without the code.
 
 ### 🧰 Download engine (new)
 - **Output formats:** MP4, WebM, MP3, M4A.
@@ -139,7 +152,7 @@
 ## Notes
 
 - Only download your own content or content you have permission to download; complying with copyright and Kick's terms is your responsibility.
-- With torrents your IP address is visible to other peers (the proxy setting does not apply to torrent peers); use a VPN if you want privacy. The torrent engine uses TCP, DHT and trackers only (no uTP or WebRTC peers), so it may find fewer peers than well-known torrent clients.
+- With torrents your IP address is visible to other peers (the proxy setting does not apply to torrent peers); use a VPN if you want privacy. The torrent engine uses uTP, TCP, DHT and trackers; browser-only WebRTC peers are not supported.
 - VOID Premium is not affiliated with or endorsed by Kick.
 
 ## Third-party components
