@@ -1,19 +1,19 @@
 {
   "version": "2.3.1",
-  "notes": "Arkadan gelen yayın sesi giderildi, Bağlı penceresi artık üstte açılıyor, gizlenen pencerede videolar duruyor.",
+  "notes": "Eklenti artık uygulamanın içinden tek tuşla iniyor, Hakkında bölümüne diğer projeler eklendi, arkadan gelen yayın sesi giderildi.",
   "changes": {
     "tr": [
-      "Arkadan gelen Kick yayını sesi giderildi.",
-      "Bağlantı durumu penceresi artık içeriğin altında kalmıyor.",
-      "Pencere gizlenince videolar duruyor.",
-      "Güvenlik güncellemesi (cross-spawn)."
+      "Eklenti İndirme Merkezi'nden tek tuşla iniyor.",
+      "Yeni Eklenti sekmesi: kurulum adımları ve bağlantı durumu.",
+      "Hakkında bölümünde diğer GitHub projeleri.",
+      "Arkadan gelen yayın sesi ve üst pencere sorunu giderildi."
     ],
     "en": [
-      "Fixed background Kick stream audio.",
-      "The connection status popup no longer hides behind the content.",
-      "Videos pause when the window is hidden.",
-      "Security update (cross-spawn)."
+      "Get the extension from the Download Center in one click.",
+      "New Extension tab with setup steps and status.",
+      "Other GitHub projects on the About page.",
+      "Fixed background stream audio and the hidden popup."
     ]
   },
-  "sha256": "d6454916bf85f9d70158b9e2581fe9bd634be7b652819080972cf4636ee84e20"
+  "sha256": "de10e31797ae8dd9eb3d79a4a466cc5487b855131b7670a9fa917d37aa906f60"
 }

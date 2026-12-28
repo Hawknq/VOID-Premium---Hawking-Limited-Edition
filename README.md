@@ -109,9 +109,15 @@
 
 Chrome, Opera ve Brave'de indirmeleri uygulamaya devreder, sayfadaki videolara **indir** düğmesi koyar, sağ tık menüsü ekler.
 
-1. Uygulamada **İndirme Merkezi → Tarayıcı eklentisi** bölümünü aç, bağlantıyı etkinleştir ve **Eklenti klasörünü aç** de.
-2. Tarayıcıda `chrome://extensions` (Opera: `opera://extensions`, Brave: `brave://extensions`) sayfasında **Geliştirici modu**nu aç, **Paketlenmemiş öğe yükle** ile o klasörü seç.
-3. Uygulamadaki **eşleştirme kodunu** eklentinin penceresine yapıştır.
+<img src="images/14-eklenti-sekmesi.png" alt="Uygulama içindeki Eklenti sekmesi" width="720">
+
+Eklenti uygulamanın içinde gelir; ayrıca bir şey indirmen gerekmez.
+
+1. **İndirme Merkezi → Eklentiyi indir** de. Dosyalar **Belgeler\VOID ile indir** klasörüne iner, bağlantı açılır ve **Eklenti** sekmesi gelir.
+2. Tarayıcının eklenti sayfasını aç (sekmedeki düğme adresi kopyalar), **Geliştirici modu**nu aç, **Paketlenmemiş öğe yükle** ile o klasörü seç.
+3. Sekmedeki **eşleştirme kodunu** eklentinin penceresine yapıştır. Bağlanınca sekmede "Eklenti bağlandı" yazar.
+
+Uygulama güncellendiğinde klasördeki dosyalar da yenilenir; eklenti sayfasında **yenile** demen yeterli.
 
 Bağlantı yalnızca kendi bilgisayarında (127.0.0.1) çalışır, varsayılan olarak kapalıdır ve kod olmadan istek kabul etmez.
 

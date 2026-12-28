@@ -93,9 +93,15 @@
 
 For Chrome, Opera and Brave: hands downloads over to the app, adds a **download** button on page videos and a right-click menu. The extension's own interface is in Turkish.
 
-1. In the app open **Download Center → Browser extension**, turn the connection on and choose **Open extension folder**.
-2. On `chrome://extensions` (Opera: `opera://extensions`, Brave: `brave://extensions`) enable **Developer mode**, click **Load unpacked** and select that folder.
-3. Paste the app's **pairing code** into the extension popup.
+<img src="images/en-14-extension-tab.png" alt="Extension tab in the app" width="720">
+
+The extension ships inside the app; there is nothing else to download.
+
+1. Choose **Download Center → Download extension**. The files are saved to **Documents\VOID ile indir**, the connection is turned on and the **Extension** tab opens.
+2. Open your browser's extensions page (the tab copies the address), enable **Developer mode**, click **Load unpacked** and select that folder.
+3. Paste the **pairing code** from the tab into the extension popup. The tab shows when it is connected.
+
+When the app updates, the files in that folder are refreshed too; just press **reload** on the extensions page.
 
 The connection works on your own computer only (127.0.0.1), is off by default and rejects requests without the code.
 

@@ -1,13 +1,21 @@
 # Sürüm notları
 
-## v2.3.1 — Arka plandaki ses düzeltmesi
+## v2.3.1 — Eklenti uygulamanın içinde, arka plan sesi düzeltmesi
+### Yeni
+- **🧩 Eklenti sekmesi:** VOID ile indir eklentisi **İndirme Merkezi → Eklentiyi indir** ile tek tuşta Belgeler'e iner; adım adım kurulum, eşleştirme kodu ve bağlantı durumu tek ekranda.
+- **💻 Hakkında:** diğer GitHub projeleri (VOID Quality, Deals, Capture) ve bağlantılar, tıklanabilir.
+- Uygulama güncellenince indirilmiş eklenti dosyaları da yenilenir.
 ### Düzeltmeler
 - **Arkadan gelen yayın sesi:** Kick bağlantısı için kullanılan gizli pencere, ana sayfadaki canlı yayını oynatıyordu. Pencere susturuldu ve yayın artık hiç indirilmiyor.
 - **Bağlantı penceresi:** Üst bardaki **Bağlı** düğmesine basınca açılan pencere artık içeriğin üstünde.
 - Pencere küçültülünce ya da tepsiye gizlenince oynatıcılar duruyor.
+- Eklenti bağlandığı hâlde "Henüz bağlanmadı" yazabilmesi giderildi.
 - Güvenlik: `cross-spawn` bağımlılığı güncellendi.
 
-## v2.3.1 (English) — Background sound fix
+## v2.3.1 (English) — Extension inside the app, background sound fix
+- New **Extension** tab: get the "VOID ile indir" extension from the Download Center with one click, with setup steps, pairing code and connection status.
+- About page: other GitHub projects with clickable links.
+- Downloaded extension files are refreshed when the app updates.
 - Fixed live stream audio coming from the hidden window used to reach Kick; the stream is no longer downloaded at all.
 - The connection status popup now opens above the content.
 - Players pause when the window is minimized or hidden to the tray.
