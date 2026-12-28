@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.4.0-22c55e?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.4.1-22c55e?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22c55e?style=for-the-badge">
 </p>
@@ -85,7 +85,7 @@
 - **Altyazı:** İstersen `.srt` olarak indirir ya da MP4'ün içine gömer.
 - **Oynatma listesi:** Liste bağlantısını yapıştır, istediğin videoları seç; sırayla indirilir, biri hata verirse diğerleri sürer.
 
-### ✂️ Düzenleyici (yeni)
+### ✂️ Düzenleyici
 - **Kes, birleştir, hızlandır:** İndirdiğin ya da bilgisayarındaki bir videodan bölümler seç, sırala, birleştir; 0,25×–4× hız ver.
 - **Ses:** Ses seviyesini yükselt/azalt ya da dengele (normalleştir).
 - **Dikey şablon:** TikTok / Shorts / Reels için oyun üstte, kamera altta düzeni; kamera bölgesini önizlemede çerçeveyle seç.
@@ -93,7 +93,7 @@
 - **Kick sohbeti:** Yayının sohbetini videoya göm; sohbet yoğunluğuna göre **en hareketli anları** bul ve bölüm olarak ekle.
 - **Otomatik altyazı:** Çevrimdışı konuşma tanıma ile `.srt` üret, istersen videoya göm.
 
-### 📥 İndirme Merkezi (yeni)
+### 📥 İndirme Merkezi
 - **Hızlandırılmış dosya indirme:** Herhangi bir `http/https` bağlantısını dosya başına 1–16 paralel bağlantıyla indirir; kesilirse kaldığı yerden sürer, hız sınırı ve sağlama toplamı (SHA-256 / SHA-1 / MD5) doğrulaması vardır. Dosyalar türüne göre klasörlenir (Video, Müzik, Belgeler…).
 - **Torrent ve magnet:** `magnet:` bağlantısı yapıştır ya da `.torrent` dosyası seç; indirmeden önce hangi dosyaların ineceğini seç. İndirme bitince paylaşma (süre ya da oran) isteğe bağlıdır, indirme/yükleme hız sınırı ayarlanır.
 - **Duraklat / devam et / iptal**, canlı hız, eş ve bağlantı sayısı; kendi sekmesinde, Kick ve YouTube kuyruğundan ayrı.
@@ -103,7 +103,7 @@
 - **RSS beslemeleri:** Yeni öğeleri listeler; istersen süzgece uyanları kendiliğinden indirir.
 - **Internet Archive araması:** Arşivdeki içerikleri arayıp torrentle indirir.
 
-### 🧩 Tarayıcı eklentisi — VOID ile indir (yeni)
+### 🧩 Tarayıcı eklentisi — VOID ile indir
 
 <img src="images/13-eklenti.png" alt="VOID ile indir eklenti penceresi" width="320">
 
@@ -124,25 +124,25 @@ Bağlantı yalnızca kendi bilgisayarında (127.0.0.1) çalışır, varsayılan 
 ### 🧰 Diğer VOID eklentileri
 **Eklenti** sekmesinden **VOID Quality**, **VOID Deals** ve **VOID Capture** de tek tuşla indirilir. Dosyalar **Belgeler\VOID Eklentiler** klasörüne gelir; tarayıcıya "Paketlenmemiş öğe yükle" ile bir kez eklenir.
 
-### 🧰 İndirme motoru (yeni)
+### 🧰 İndirme motoru
 - **Çıktı biçimleri:** MP4, WebM, MP3, M4A.
 - **Hedef boyut:** Discord (10/25/50 MB), WhatsApp (16 MB), X (512 MB) ya da kendi sınırın; dosya o boyutun altına sığdırılır.
 - **Donanım hızlandırma:** NVIDIA, AMD ya da Intel kartını kullan; sorun çıkarsa otomatik işlemciye döner.
 - **Kesilen indirmeye devam:** Doğrudan dosya indirmeleri kaldığı yerden sürer.
 - **Canlı yayın kaydı:** Canlı Kick yayınını kaydet, istediğin an durdur; kayıt korunur.
 
-### 📚 Kütüphane (yeni)
+### 📚 Kütüphane
 - **Favoriler, etiketler, koleksiyonlar** ve galeri görünümü.
 - **İstatistik ve disk:** Son 14 gün, en çok indirilen kanallar, disk kullanımı.
 - **Temizlik önerisi** (geri dönüşüm kutusuna gönderir, favorilere dokunmaz) ve **kopya dosya** bulucu.
 - Daha önce indirdiğin içerik tekrar seçilirse uyarır.
 
-### 🤖 Otomasyon (yeni)
+### 🤖 Otomasyon
 - **Kurallar:** Kanalda yeni klip çıkınca görüntülenme, süre ve kelime koşuluna uyanlar kendiliğinden indirilir.
 - **Zamanlı toplu indirme:** Seçtiğin saat ve günlerde bir kanalın en yeni klipleri indirilir.
 - **Klasör izleme:** Klasöre bırakılan `.txt` / `.url` / `.md` içindeki Kick bağlantıları kuyruğa eklenir.
 
-### 🛠️ Sistem (yeni)
+### 🛠️ Sistem
 - **Vekil (proxy)** desteği, **tanılama paketi** (kişisel veri içermeyen ZIP), **mini mod** (Ctrl+M), taşınabilir sürüm betiği ve isteğe bağlı **Discord durumu**.
 
 ### 📋 Kuyruk ve otomasyon
@@ -230,7 +230,7 @@ Hayır. Yalnızca herkese açık içerikler indirilir.
 
 ## Üçüncü taraf bileşenler
 
-Kurulum paketi şu açık kaynak bileşenleri içerir (her biri kendi lisansına tabidir, VOID lisansı bunları kapsamaz): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) ikilisi ([ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) üzerinden, GPL-3.0-or-later; kaynak kodu ffmpeg.org'dadır), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0), [WebTorrent](https://github.com/webtorrent/webtorrent) ve bağımlılıkları (çoğunlukla MIT; torrent motoru).
+Kurulum paketi şu açık kaynak bileşenleri içerir (her biri kendi lisansına tabidir, VOID lisansı bunları kapsamaz): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) ikilisi ([ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) üzerinden, GPL-3.0-or-later; kaynak kodu ffmpeg.org'dadır), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0), [WebTorrent](https://github.com/webtorrent/webtorrent) ve bağımlılıkları (çoğunlukla MIT; torrent motoru), [gifenc](https://github.com/mattdesl/gifenc) (MIT; VOID Capture eklentisinde).
 
 ## Lisans
 

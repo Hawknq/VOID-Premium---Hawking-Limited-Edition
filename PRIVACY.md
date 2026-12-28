@@ -27,6 +27,12 @@ Bu isteklerde yalnızca istenen içeriğin adresi ve standart bağlantı bilgile
 ## Tarayıcı eklentisi
 "VOID ile indir" eklentisi yalnızca bilgisayarındaki uygulamaya (127.0.0.1) bağlanır. Devrettiğin indirmenin adresini, dosya adını ve geldiği sayfayı uygulamaya iletir; başka bir sunucuya veri göndermez. Çerez ve şifre iletmez. Videoları algılamak için açtığın sayfalardaki medya isteklerine bakar; bu bilgi tarayıcında kalır.
 
+Uygulamayla gelen **VOID Quality**, **VOID Deals** ve **VOID Capture** eklentileri yalnızca sen indirip tarayıcına eklersen çalışır ve kendi gizlilik metinlerine tabidir: [Quality](https://github.com/Hawknq/VOID-Quality/blob/main/PRIVACY.md) · [Deals](https://github.com/Hawknq/VOID-Deals/blob/main/PRIVACY.md) · [Capture](https://github.com/Hawknq/void-capture/blob/main/PRIVACY.md).
+
+## İsteğe bağlı özellikler
+- **Otomatik altyazı:** İlk kullanımda konuşma tanıma modeli Hugging Face'ten (huggingface.co) indirilir; videon hiçbir yere gönderilmez.
+- **Discord durumu:** Açarsan durum bilgisi bilgisayarındaki Discord uygulamasına iletilir.
+
 ## Pano
 "Pano algılama" açıkken uygulama, panoya kopyaladığınız metnin Kick veya YouTube linki olup olmadığını **yalnızca bilgisayarınızda** kontrol eder. Pano içeriği kaydedilmez ve gönderilmez.
 

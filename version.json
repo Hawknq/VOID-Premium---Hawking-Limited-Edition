@@ -1,17 +1,17 @@
 {
-  "version": "2.4.0",
-  "notes": "VOID Quality, Deals ve Capture eklentileri artık uygulamanın Eklenti sekmesinden kurulum adımlarıyla indiriliyor.",
+  "version": "2.4.1",
+  "notes": "VOID Quality, Deals ve Capture uygulamadan indiriliyor; dar pencere taşması ve sekme kısayolları düzeltildi.",
   "changes": {
     "tr": [
-      "VOID Quality, Deals ve Capture uygulamadan indirilir.",
-      "Her eklenti için kurulum adımları ve kullanım ipuçları.",
-      "İndirilen eklentiler güncellemeyle yenilenir."
+      "VOID Quality, Deals ve Capture Eklenti sekmesinden indirilir.",
+      "Dar pencerede taşan indirme seçenekleri düzeltildi.",
+      "Ctrl+1…9 yan menü sırasıyla çalışır."
     ],
     "en": [
-      "Get VOID Quality, Deals and Capture from the app.",
-      "Setup steps and usage tips for each.",
-      "Downloaded extensions refresh with updates."
+      "Get Quality, Deals and Capture from the Extension tab.",
+      "Fixed option overflow in narrow windows.",
+      "Ctrl+1…9 follows the sidebar."
     ]
   },
-  "sha256": "092f28df90c9a633538287ce36cdf089b5e73ddacdc7e1814f3d2e36cbfe7beb"
+  "sha256": "ba577114a69d23fd09ce112d7a1260d13dde15c4d0a62efeba4f99ee6170d573"
 }

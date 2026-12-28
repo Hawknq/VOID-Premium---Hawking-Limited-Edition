@@ -1,5 +1,16 @@
 # Sürüm notları
 
+## v2.4.1 — Tarama düzeltmeleri
+- Dar pencerede İndirme Merkezi'ndeki gelişmiş seçenekler artık taşmıyor.
+- Ctrl+1…9 kısayolları yan menüdeki sırayı açıyor (önceden bazı sekmeler atlanıyordu).
+- İndirilen eklentilerin KURULUM.txt dosyasına uygulamaya uygun not eklendi.
+- Gizlilik metni ve üçüncü taraf listesi güncellendi.
+
+## v2.4.1 (English)
+- Download Center options no longer overflow in a narrow window; Ctrl+1…9 follows the sidebar order; setup notes and privacy text updated.
+
+---
+
 ## v2.4.0 — Tüm VOID eklentileri tek yerde
 - **Eklenti** sekmesinden **VOID Quality 2.0.0**, **VOID Deals 1.8.0** ve **VOID Capture 1.5.0** tek tuşla indirilir.
 - Her eklenti için kısa kullanım ipuçları ve adım adım kurulum (Chrome, Opera, Brave).

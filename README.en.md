@@ -16,7 +16,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.4.0-f33b46?style=for-the-badge">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.4.1-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-included-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-all_rights_reserved-f33b46?style=for-the-badge">
 </p>
@@ -69,7 +69,7 @@
 - **Subtitles:** download as `.srt` or embed in the MP4.
 - **Playlists:** paste a playlist link, pick videos; they download in order and a failure does not stop the rest.
 
-### ✂️ Editor (new)
+### ✂️ Editor
 - **Cut, join, speed up:** pick segments from a video you downloaded or have locally, reorder and join them; speed 0.25×–4×.
 - **Audio:** raise/lower the volume or normalize it.
 - **Vertical template:** game on top, camera below for TikTok / Shorts / Reels; pick the camera area with a frame on the preview.
@@ -77,7 +77,7 @@
 - **Kick chat:** burn the stream's chat into the video; find the **most active moments** by chat density and add them as segments.
 - **Automatic subtitles:** generate `.srt` with offline speech recognition and optionally burn them in.
 
-### 📥 Download Center (new)
+### 📥 Download Center
 - **Accelerated file downloads:** Any `http/https` link downloads with 1–16 parallel connections per file; interrupted downloads resume, with a speed limit and checksum (SHA-256 / SHA-1 / MD5) verification. Files are sorted into folders by type (Video, Music, Documents…).
 - **Torrent and magnet:** Paste a `magnet:` link or choose a `.torrent` file; pick which files to download before it starts. Sharing after the download (by time or ratio) is optional, and download/upload speed limits are available.
 - **Pause / resume / cancel**, live speed, peer and connection counts; in its own tab, separate from the Kick and YouTube queue.
@@ -87,7 +87,7 @@
 - **RSS feeds:** Lists new items and can download the ones matching your filter automatically.
 - **Internet Archive search:** Search the archive and download via torrent.
 
-### 🧩 Browser extension — VOID ile indir (new)
+### 🧩 Browser extension — VOID ile indir
 
 <img src="images/13-eklenti.png" alt="VOID ile indir extension popup" width="320">
 
@@ -108,25 +108,25 @@ The connection works on your own computer only (127.0.0.1), is off by default an
 ### 🧰 Other VOID extensions
 The **Extension** tab also downloads **VOID Quality**, **VOID Deals** and **VOID Capture** in one click. Files go to **Documents\VOID Eklentiler**; add each once with "Load unpacked". Their own interfaces are in Turkish.
 
-### 🧰 Download engine (new)
+### 🧰 Download engine
 - **Output formats:** MP4, WebM, MP3, M4A.
 - **Target size:** Discord (10/25/50 MB), WhatsApp (16 MB), X (512 MB) or your own limit; the file is fitted under it.
 - **Hardware acceleration:** use an NVIDIA, AMD or Intel card; falls back to the processor automatically on problems.
 - **Resume interrupted downloads:** direct-file downloads continue where they stopped.
 - **Live stream recording:** record a live Kick stream and stop whenever you like; the recording is kept.
 
-### 📚 Library (new)
+### 📚 Library
 - **Favorites, tags, collections** and a gallery view.
 - **Statistics and disk:** last 14 days, most downloaded channels, disk usage.
 - **Cleanup suggestion** (sends to the recycle bin, never touches favorites) and a **duplicate finder**.
 - Warns when you select content you already downloaded.
 
-### 🤖 Automation (new)
+### 🤖 Automation
 - **Rules:** new clips on a channel that match views, length and word conditions are downloaded automatically.
 - **Scheduled batch download:** a channel's newest clips are downloaded at the times and days you choose.
 - **Folder watch:** Kick links in `.txt` / `.url` / `.md` files dropped into a folder are added to the queue.
 
-### 🛠️ System (new)
+### 🛠️ System
 - **Proxy** support, a **diagnostics bundle** (ZIP without personal data), **mini mode** (Ctrl+M), a portable-build script and an optional **Discord status**.
 
 ### 📋 Queue and automation
@@ -170,6 +170,8 @@ The **Extension** tab also downloads **VOID Quality**, **VOID Deals** and **VOID
 ## Third-party components
 
 The installer bundles these open source components, each under its own license (the VOID license does not cover them): [Electron](https://www.electronjs.org/) (MIT), [ffmpeg](https://ffmpeg.org/) binary via [ffmpeg-static](https://github.com/eugeneware/ffmpeg-static) (GPL-3.0-or-later; source at ffmpeg.org), [hls.js](https://github.com/video-dev/hls.js) (Apache-2.0), [WebTorrent](https://github.com/webtorrent/webtorrent) and its dependencies (mostly MIT; torrent engine).
+
+The VOID Capture extension also includes [gifenc](https://github.com/mattdesl/gifenc) (MIT).
 
 ## License
 
