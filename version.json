@@ -1,21 +1,21 @@
 {
-  "version": "2.1.0",
-  "notes": "İndirme Merkezi: her dosya bağlantısı için çok bağlantılı hızlandırılmış indirme, torrent ve magnet desteği (dosya seçimi, paylaşma, hız sınırı), duraklat/devam et. Kick ve YouTube indirmeleri aynen sürüyor.",
+  "version": "2.2.0",
+  "notes": "İndirme Merkezi: sürükle-bırak, tümünü duraklat/sürdür, toplam hız ve geçmiş süzgeci. Aynı adlı dosyaların ezilmesi, duraklat/iptal ve torrent hataları düzeltildi.",
   "changes": {
     "tr": [
-      "İndirme Merkezi: yeni sekme; dosya, torrent ve magnet indirme.",
-      "Dosya indirme: 1–16 paralel bağlantı, kaldığı yerden devam, hız sınırı, sağlama toplamı doğrulama, türe göre klasörleme.",
-      "Torrent: .torrent ya da magnet ile indir, indirmeden önce dosya seç, istersen süre/oran kadar paylaş, indirme/yükleme sınırı.",
-      "Çalışan indirmeler duraklatılıp devam ettirilebilir.",
-      "Düzeltme: Windows paketine doğru ffmpeg (ffmpeg.exe) konuldu; paket artık yayından önce otomatik denetleniyor."
+      "Sürükle-bırak: bağlantı, magnet ya da .torrent dosyasını pencereye bırak.",
+      "İndirme Merkezi: toplam hız, tümünü duraklat / sürdür; geçmişte Dosya/Torrent süzgeci.",
+      "Düzeltme: aynı adlı iki indirme birbirinin üzerine yazmıyor; başlarken Duraklat/İptal artık çalışıyor.",
+      "Düzeltme: takılan torrentler Kick indirmelerini bekletmiyor; paylaşan torrent tamamlandı sayılıyor.",
+      "Düzeltme: disk hatasında torrent takılmıyor; kaldırılan yarım indirmenin geçici dosyaları siliniyor."
     ],
     "en": [
-      "Download Center: new tab for file, torrent and magnet downloads.",
-      "File downloads: 1–16 parallel connections, resume, speed limit, checksum verification, folders by type.",
-      "Torrent: download via .torrent or magnet, choose files first, optionally share by time/ratio, download/upload limits.",
-      "Running downloads can be paused and resumed.",
-      "Fix: the Windows package now ships the correct ffmpeg (ffmpeg.exe); packages are now verified automatically before release."
+      "Drag and drop links, magnets or .torrent files onto the window.",
+      "Download Center: total speed, pause all / resume all; Files/Torrents history filter.",
+      "Fix: two downloads with the same name no longer overwrite each other; Pause/Cancel now works while starting.",
+      "Fix: stuck torrents no longer block Kick downloads; a seeding torrent counts as finished.",
+      "Fix: torrents no longer hang on disk errors; temporary files of removed downloads are deleted."
     ]
   },
-  "sha256": "84f7c18cfb397fc4f518189798a7abd7071990c08cf971fa50972e3607f8ed2e"
+  "sha256": "24c5e4174d6e64cceb99dc88cdfe958fac4d86f2d5ffb47988ed8b5f296c2362"
 }

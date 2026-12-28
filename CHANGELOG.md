@@ -1,5 +1,36 @@
 # Sürüm notları
 
+## v2.2.0 — İndirme Merkezi: hata düzeltmeleri ve kolaylıklar
+Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
+
+### Yeni
+- **Sürükle-bırak:** bağlantıyı, magnet'i ya da `.torrent` dosyasını pencereye bırak.
+- İndirme Merkezi'nde toplam indirme/yükleme hızı ve **Tümünü duraklat / Tümünü sürdür** düğmeleri.
+- İndirme geçmişinde **Dosya/Torrent** süzgeci.
+
+### Düzeltmeler
+- Aynı adlı iki eşzamanlı indirme artık birbirinin üzerine yazmıyor.
+- İndirme başlarken basılan Duraklat/İptal artık yok sayılmıyor.
+- Duraklatıp hemen sürdürünce indirme hataya düşmüyor.
+- Disk hatasında torrent sonsuza dek beklemek yerine hata veriyor.
+- Listeden kaldırılan yarım indirmenin geçici dosyaları siliniyor.
+- Takılan torrentler artık Kick indirmelerini bekletmiyor (İndirme Merkezi'nin ayrı yuvaları var).
+- Paylaşan torrent hemen "tamamlandı" sayılıyor; "kuyruk bitince" eylemini engellemiyor.
+- Dosya ve torrentler geçmişte Kick olarak sayılmıyor.
+- Sağdaki kuyruktaki "Bitenleri temizle" İndirme Merkezi listesini silmiyor.
+
+---
+
+## v2.2.0 (English) — Download Center: fixes and quality of life
+Update from inside the app or run the new installer; your settings and history are kept.
+
+- **Drag and drop** links, magnets or `.torrent` files onto the window.
+- Total download/upload speed and **Pause all / Resume all** in the Download Center.
+- **Files/Torrents** filter in the history.
+- Fixed: two downloads with the same name no longer overwrite each other; Pause/Cancel while a download is starting is no longer ignored; quick pause then resume no longer fails; a torrent no longer hangs forever on a disk error; temporary files are removed with removed downloads; stuck torrents no longer block Kick downloads; a seeding torrent counts as finished; files and torrents are no longer counted as Kick in the history; the queue's "Clear finished" no longer clears the Download Center.
+
+---
+
 ## v2.1.0 — İndirme Merkezi
 Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
 

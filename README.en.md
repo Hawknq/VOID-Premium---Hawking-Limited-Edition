@@ -16,7 +16,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.1.0-f33b46?style=for-the-badge">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.2.0-f33b46?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-included-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-all_rights_reserved-f33b46?style=for-the-badge">
 </p>
@@ -81,6 +81,7 @@
 - **Accelerated file downloads:** Any `http/https` link downloads with 1–16 parallel connections per file; interrupted downloads resume, with a speed limit and checksum (SHA-256 / SHA-1 / MD5) verification. Files are sorted into folders by type (Video, Music, Documents…).
 - **Torrent and magnet:** Paste a `magnet:` link or choose a `.torrent` file; pick which files to download before it starts. Sharing after the download (by time or ratio) is optional, and download/upload speed limits are available.
 - **Pause / resume / cancel**, live speed, peer and connection counts; in its own tab, separate from the Kick and YouTube queue.
+- **Drag and drop** (links, magnets, `.torrent`), total speed indicator and **Pause all / Resume all**.
 
 ### 🧰 Download engine (new)
 - **Output formats:** MP4, WebM, MP3, M4A.

@@ -20,7 +20,7 @@
 
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-0b0f16?style=for-the-badge&logo=windows&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.1.0-22c55e?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-2.2.0-22c55e?style=for-the-badge">
   <img alt="ffmpeg" src="https://img.shields.io/badge/ffmpeg-dahil-0b0f16?style=for-the-badge&logo=ffmpeg&logoColor=white">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-22c55e?style=for-the-badge">
 </p>
@@ -97,6 +97,7 @@
 - **Hızlandırılmış dosya indirme:** Herhangi bir `http/https` bağlantısını dosya başına 1–16 paralel bağlantıyla indirir; kesilirse kaldığı yerden sürer, hız sınırı ve sağlama toplamı (SHA-256 / SHA-1 / MD5) doğrulaması vardır. Dosyalar türüne göre klasörlenir (Video, Müzik, Belgeler…).
 - **Torrent ve magnet:** `magnet:` bağlantısı yapıştır ya da `.torrent` dosyası seç; indirmeden önce hangi dosyaların ineceğini seç. İndirme bitince paylaşma (süre ya da oran) isteğe bağlıdır, indirme/yükleme hız sınırı ayarlanır.
 - **Duraklat / devam et / iptal**, canlı hız, eş ve bağlantı sayısı; kendi sekmesinde, Kick ve YouTube kuyruğundan ayrı.
+- **Sürükle-bırak** (bağlantı, magnet, `.torrent`), toplam hız göstergesi ve **Tümünü duraklat / sürdür**.
 
 ### 🧰 İndirme motoru (yeni)
 - **Çıktı biçimleri:** MP4, WebM, MP3, M4A.
