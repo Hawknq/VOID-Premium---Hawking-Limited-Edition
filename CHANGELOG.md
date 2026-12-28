@@ -1,68 +1,38 @@
 # Sürüm notları
 
-## v2.2.0 — İndirme Merkezi: hata düzeltmeleri ve kolaylıklar
-Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
-
-### Yeni
-- **Sürükle-bırak:** bağlantıyı, magnet'i ya da `.torrent` dosyasını pencereye bırak.
-- İndirme Merkezi'nde toplam indirme/yükleme hızı ve **Tümünü duraklat / Tümünü sürdür** düğmeleri.
-- İndirme geçmişinde **Dosya/Torrent** süzgeci.
-
-### Düzeltmeler
-- Aynı adlı iki eşzamanlı indirme artık birbirinin üzerine yazmıyor.
-- İndirme başlarken basılan Duraklat/İptal artık yok sayılmıyor.
-- Duraklatıp hemen sürdürünce indirme hataya düşmüyor.
-- Disk hatasında torrent sonsuza dek beklemek yerine hata veriyor.
-- Listeden kaldırılan yarım indirmenin geçici dosyaları siliniyor.
-- Takılan torrentler artık Kick indirmelerini bekletmiyor (İndirme Merkezi'nin ayrı yuvaları var).
-- Paylaşan torrent hemen "tamamlandı" sayılıyor; "kuyruk bitince" eylemini engellemiyor.
-- Dosya ve torrentler geçmişte Kick olarak sayılmıyor.
-- Sağdaki kuyruktaki "Bitenleri temizle" İndirme Merkezi listesini silmiyor.
-
----
-
-## v2.2.0 (English) — Download Center: fixes and quality of life
-Update from inside the app or run the new installer; your settings and history are kept.
-
-- **Drag and drop** links, magnets or `.torrent` files onto the window.
-- Total download/upload speed and **Pause all / Resume all** in the Download Center.
-- **Files/Torrents** filter in the history.
-- Fixed: two downloads with the same name no longer overwrite each other; Pause/Cancel while a download is starting is no longer ignored; quick pause then resume no longer fails; a torrent no longer hangs forever on a disk error; temporary files are removed with removed downloads; stuck torrents no longer block Kick downloads; a seeding torrent counts as finished; files and torrents are no longer counted as Kick in the history; the queue's "Clear finished" no longer clears the Download Center.
-
----
-
-## v2.1.0 — İndirme Merkezi
+## v2.2.0 — İndirme Merkezi
 Uygulama içinden güncelleyebilir ya da yeni kurulum dosyasını çalıştırabilirsin; ayarların ve geçmişin korunur.
 
 ### Yeni
 - **İndirme Merkezi (yeni sekme):** Kick ve YouTube dışındaki her şey için tek yer.
-- **Hızlandırılmış dosya indirme:** `http/https` bağlantısını dosya başına 1–16 paralel bağlantıyla indirir. Kesilen indirme kaldığı yerden sürer, sunucu parçalı indirmeyi desteklemiyorsa tek bağlantıya döner. Hız sınırı, sağlama toplamı (SHA-256 / SHA-1 / MD5) doğrulaması, kendi klasörünü seçme, "yönlendiren sayfa" alanı, dosya adı değiştirme ve toplu bağlantı ekleme (her satıra bir bağlantı) var. Dosyalar türüne göre klasörlenir.
-- **Torrent ve magnet:** `magnet:` bağlantısı ya da `.torrent` dosyasıyla indir; indirmeden önce hangi dosyaların ineceğini seç. İstersen bitince paylaş (süre ya da oran dolana kadar). İndirme ve yükleme hız sınırı ayrı ayrı ayarlanır. Paylaşan torrent indirme sırasını meşgul etmez.
-- Çalışan indirmeler duraklatılıp devam ettirilebilir; uygulama kapanınca yarım kalanlar duraklatılır, açılışta "Devam et" ile sürer.
+- **Hızlandırılmış dosya indirme:** `http/https` bağlantısını dosya başına 1–16 paralel bağlantıyla indirir; kesilirse kaldığı yerden sürer. Hız sınırı, sağlama toplamı (SHA-256 / SHA-1 / MD5) doğrulaması, klasör seçimi, dosya adı değiştirme, toplu bağlantı ekleme ve türe göre klasörleme var.
+- **Torrent ve magnet:** `magnet:` bağlantısı ya da `.torrent` dosyasıyla indir, indirmeden önce dosyaları seç, istersen süre ya da oran kadar paylaş, indirme/yükleme sınırı koy.
+- **Sürükle-bırak:** bağlantıyı, magnet'i ya da `.torrent` dosyasını pencereye bırak.
+- Duraklat / devam et, **Tümünü duraklat / Tümünü sürdür**, toplam hız göstergesi ve geçmişte **Dosya/Torrent** süzgeci.
+- İndirme Merkezi'nin kendi sırası var; Kick indirmelerini bekletmez.
 
 ### Düzeltmeler
-- Windows paketine doğru ffmpeg (`ffmpeg.exe`) konuldu; paket artık yayından önce otomatik denetleniyor (ffmpeg.exe var mı, yerel/Linux dosya yok mu).
+- Windows paketine doğru ffmpeg (`ffmpeg.exe`) konuldu; paket artık yayından önce otomatik denetleniyor.
 
 ### Bilmen gerekenler
 - Torrentte IP adresin diğer eşlere görünür ve vekil ayarı torrent eşlerine uygulanmaz; gizlilik için VPN kullan.
-- Torrent motoru yalnızca TCP, DHT ve izleyici kullanır (uTP ve WebRTC eşleri yok); bu yüzden bilinen torrent istemcilerinden daha az eş bulabilir ve daha yavaş olabilir.
+- Torrent motoru yalnızca TCP, DHT ve izleyici kullanır (uTP ve WebRTC eşleri yok); bilinen torrent istemcilerinden daha yavaş olabilir.
 - Telif hakkıyla korunan içerikleri izinsiz indirmek ve paylaşmak sana aittir.
-- Kurulum dosyası ~6 MB büyüdü; imzasız olduğu için antivirüs yanlış pozitif verebilir.
-- Tarayıcıdan "VOID ile indir" bağlantısı bu sürümde yok.
+- Kurulum dosyası imzasız olduğu için antivirüs yanlış pozitif verebilir.
 
 ---
 
-## v2.1.0 (English) — Download Center
+## v2.2.0 (English) — Download Center
 Update from inside the app or run the new installer; your settings and history are kept.
 
 - **Download Center (new tab):** one place for everything that is not Kick or YouTube.
-- **Accelerated file downloads:** `http/https` links download with 1–16 parallel connections per file. Interrupted downloads resume, and it falls back to a single connection when the server does not support ranges. Includes a speed limit, checksum (SHA-256 / SHA-1 / MD5) verification, custom folder, referrer field, file renaming and bulk add (one link per line). Files are sorted into folders by type.
-- **Torrent and magnet:** download with a `magnet:` link or a `.torrent` file and choose which files to fetch beforehand. Optionally keep sharing afterwards (for a set time or until a ratio). Download and upload speed limits are separate. A sharing torrent does not occupy a download slot.
-- Running downloads can be paused and resumed; on exit unfinished ones are paused and continue with "Resume" on the next start.
-
-Fix: the Windows package now ships the correct ffmpeg (`ffmpeg.exe`); packages are verified automatically before release.
-
-Good to know: with torrents your IP address is visible to peers and the proxy setting does not apply to torrent peers (use a VPN for privacy); the engine uses TCP, DHT and trackers only (no uTP/WebRTC peers), so it may find fewer peers and be slower than well-known torrent clients; downloading and sharing copyrighted content without permission is your responsibility; the installer grew by ~6 MB and is unsigned, so antivirus false positives are possible; a browser "Download with VOID" link is not part of this version.
+- **Accelerated file downloads:** 1–16 parallel connections per file with resume, speed limit, checksum (SHA-256 / SHA-1 / MD5) verification, custom folder, file renaming, bulk add and folders by type.
+- **Torrent and magnet:** download via `magnet:` link or `.torrent` file, choose files first, optionally share by time or ratio, set download/upload limits.
+- **Drag and drop** links, magnets or `.torrent` files onto the window.
+- Pause / resume, **Pause all / Resume all**, total speed indicator and a **Files/Torrents** history filter.
+- The Download Center has its own queue and does not block Kick downloads.
+- Fix: the Windows package now ships the correct ffmpeg (ffmpeg.exe) and is verified before release.
+- Note: your IP is visible to torrent peers and the proxy setting does not apply to them; TCP/DHT/trackers only, so it may be slower than dedicated clients. The installer is unsigned.
 
 ---
 

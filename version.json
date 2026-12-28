@@ -1,20 +1,20 @@
 {
   "version": "2.2.0",
-  "notes": "İndirme Merkezi: sürükle-bırak, tümünü duraklat/sürdür, toplam hız ve geçmiş süzgeci. Aynı adlı dosyaların ezilmesi, duraklat/iptal ve torrent hataları düzeltildi.",
+  "notes": "Yeni İndirme Merkezi: hızlandırılmış dosya indirme, torrent ve magnet, sürükle-bırak, tümünü duraklat/sürdür. Windows paketindeki ffmpeg düzeltildi.",
   "changes": {
     "tr": [
-      "Sürükle-bırak: bağlantı, magnet ya da .torrent dosyasını pencereye bırak.",
-      "İndirme Merkezi: toplam hız, tümünü duraklat / sürdür; geçmişte Dosya/Torrent süzgeci.",
-      "Düzeltme: aynı adlı iki indirme birbirinin üzerine yazmıyor; başlarken Duraklat/İptal artık çalışıyor.",
-      "Düzeltme: takılan torrentler Kick indirmelerini bekletmiyor; paylaşan torrent tamamlandı sayılıyor.",
-      "Düzeltme: disk hatasında torrent takılmıyor; kaldırılan yarım indirmenin geçici dosyaları siliniyor."
+      "İndirme Merkezi: dosya, torrent ve magnet indirme için yeni sekme.",
+      "Dosya indirme: 1–16 paralel bağlantı, kaldığı yerden devam, hız sınırı, sağlama toplamı, türe göre klasörleme.",
+      "Torrent: dosya seçimi, isteğe bağlı paylaşım, indirme/yükleme sınırı.",
+      "Sürükle-bırak, tümünü duraklat / sürdür, toplam hız, geçmişte Dosya/Torrent süzgeci.",
+      "Düzeltme: Windows paketine doğru ffmpeg.exe konuldu."
     ],
     "en": [
-      "Drag and drop links, magnets or .torrent files onto the window.",
-      "Download Center: total speed, pause all / resume all; Files/Torrents history filter.",
-      "Fix: two downloads with the same name no longer overwrite each other; Pause/Cancel now works while starting.",
-      "Fix: stuck torrents no longer block Kick downloads; a seeding torrent counts as finished.",
-      "Fix: torrents no longer hang on disk errors; temporary files of removed downloads are deleted."
+      "Download Center: new tab for file, torrent and magnet downloads.",
+      "File downloads: 1–16 parallel connections, resume, speed limit, checksum, folders by type.",
+      "Torrent: file selection, optional sharing, download/upload limits.",
+      "Drag and drop, pause all / resume all, total speed, Files/Torrents history filter.",
+      "Fix: the Windows package now ships the correct ffmpeg.exe."
     ]
   },
   "sha256": "24c5e4174d6e64cceb99dc88cdfe958fac4d86f2d5ffb47988ed8b5f296c2362"
