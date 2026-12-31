@@ -109,8 +109,6 @@
 
 Chrome, Opera ve Brave'de indirmeleri uygulamaya devreder, sayfadaki videolara **indir** düğmesi koyar, sağ tık menüsü ekler.
 
-<img src="images/14-eklenti-sekmesi.png" alt="Uygulama içindeki Eklenti sekmesi" width="720">
-
 Eklenti uygulamanın içinde gelir; ayrıca bir şey indirmen gerekmez.
 
 1. **İndirme Merkezi → Eklentiyi indir** de. Dosyalar **Belgeler\VOID ile indir** klasörüne iner, bağlantı açılır ve **Eklenti** sekmesi gelir.

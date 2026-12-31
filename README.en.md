@@ -93,8 +93,6 @@
 
 For Chrome, Opera and Brave: hands downloads over to the app, adds a **download** button on page videos and a right-click menu. The extension's own interface is in Turkish.
 
-<img src="images/en-14-extension-tab.png" alt="Extension tab in the app" width="720">
-
 The extension ships inside the app; there is nothing else to download.
 
 1. Choose **Download Center → Download extension**. The files are saved to **Documents\VOID ile indir**, the connection is turned on and the **Extension** tab opens.
@@ -106,7 +104,7 @@ When the app updates, the files in that folder are refreshed too; just press **r
 The connection works on your own computer only (127.0.0.1), is off by default and rejects requests without the code.
 
 ### 🧰 Other VOID extensions
-The **Extension** tab also downloads **VOID Quality**, **VOID Deals** and **VOID Capture** in one click. Files go to **Documents\VOID Eklentiler**; add each once with "Load unpacked". Their own interfaces are in Turkish.
+The **Extension** tab also downloads **VOID Quality**, **VOID Deals** and **VOID Capture** in one click. Files go to **Documents\VOID Eklentiler**; add each once with "Load unpacked". Their interfaces are available in Turkish and English.
 
 ### 🧰 Download engine
 - **Output formats:** MP4, WebM, MP3, M4A.
